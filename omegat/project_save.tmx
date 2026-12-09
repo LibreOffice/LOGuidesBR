@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE tmx SYSTEM "tmx11.dtd">
 <tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_ae571fb" segtype="sentence" srclang="en-US"/>
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="en-US"/>
   <body>
 <!-- Default translations -->
     <tu>
@@ -11696,6 +11696,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;s0&gt;A simple sparkline example&lt;/s0&gt;&lt;s1&gt;A simple sparkline example&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171726Z" creationid="firelinux" creationdate="20261209T171726Z">
+        <seg>&lt;s0&gt;Um exemplo simples de gráfico de linhas&lt;/s0&gt;&lt;s1&gt;Um exemplo simples de gráfico de linhas&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;s0&gt;Absolute references&lt;/s0&gt;&lt;s1&gt;Absolute references&lt;/s1&gt;</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261022T201819Z" creationid="olivier" creationdate="20261022T201819Z">
@@ -20712,6 +20720,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>A simple sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171743Z" creationid="firelinux" creationdate="20261209T171743Z">
+        <seg>Um exemplo simples de gráfico de linhas</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>A single cell in a spreadsheet is identified by its column letter (found at the top of the columns) and its row number (found along the left side of the rows).</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261020T221047Z" creationid="olivier" creationdate="20261020T221047Z">
@@ -29105,6 +29121,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Both stacks should be framed with borders by selecting &lt;f0&gt;Format Data Series&lt;/f0&gt; from the context menu.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171447Z" creationid="firelinux" creationdate="20261209T171447Z">
+        <seg>Ambas as pilhas devem ser emolduradas com bordas, selecionando&lt;f0&gt;Série de dados de formato&lt;/f0&gt; a partir do menu de contexto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Both types of text boxes can be moved, resized, and deleted.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250512T124801Z" creationid="timotheonb" creationdate="20250512T124801Z">
@@ -30625,6 +30649,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Calc displays the Sparkline Properties dialog, configured for sparkline creation (Figure  &lt;t0&gt;33&lt;/t0&gt;).</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171840Z" creationid="firelinux" creationdate="20261209T171840Z">
+        <seg>O Calc exibe a caixa de diálogo Propriedades do Sparkline, configurada para a criação de sparklines (Figura&lt;t0&gt;33&lt;/t0&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Calc displays the dialog shown in Figure &lt;t3&gt;2&lt;/t3&gt;.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250816T110611Z" creationid="timotheonb" creationdate="20250816T110611Z">
@@ -31365,6 +31397,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250114T125319Z" creationid="olivier-tdf" creationdate="20250114T125254Z">
         <seg>O suporte geral do Calc para &lt;f6&gt;OpenFormula&lt;/f6&gt; leva a um nível de compatibilidade inerente com o conjunto de funções de qualquer outro aplicativo de planilha que segue o mesmo padrão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Calc’s sparklines are compatible with Microsoft Excel’s version of sparklines and can be both imported from and exported to Excel.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171753Z" creationid="firelinux" creationdate="20261209T171753Z">
+        <seg>Os minigráficos do Calc são compatíveis com a versão de minigráficos do Microsoft Excel e podem ser importados e exportados para o Excel.</seg>
       </tuv>
     </tu>
     <tu>
@@ -42465,6 +42505,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Creating a sparkline</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171802Z" creationid="firelinux" creationdate="20261209T171802Z">
+        <seg>Criando um gráfico de linhas</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Creating a spreadsheet from a template in the Start Center</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260610T005226Z" creationid="timotheonb" creationdate="20260608T130240Z">
@@ -50291,6 +50339,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Either right-click on the selected data and choose &lt;f0&gt;Sparklines &gt; Sparkline&lt;/f0&gt; from the context menu, or go to &lt;f1&gt;Insert &gt; Sparkline&lt;/f1&gt; on the Menu bar.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171828Z" creationid="firelinux" creationdate="20261209T171828Z">
+        <seg>Você pode clicar com o botão direito do mouse nos dados selecionados e escolher&lt;f0&gt;Gráficos de linhas &gt; Gráfico de linhas&lt;/f0&gt; a partir do menu de contexto, ou acesse&lt;f1&gt;Inserir &gt; Minigráfico&lt;/f1&gt; na barra de menu.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Either undo the changes manually, or click &lt;f0&gt;Cancel&lt;/f0&gt; and reopen the Options LibreOffice dialog.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250316T185228Z" creationid="olivier" creationdate="20250316T185228Z">
@@ -57455,6 +57511,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260405T115749Z" creationid="vitor" creationdate="20260405T115749Z">
         <seg>Figura &lt;seq0&gt;31&lt;/seq0&gt;: Eixo Y definido para cruzar o Eixo X no valor especificado</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;32&lt;/seq0&gt;: A simple sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171734Z" creationid="firelinux" creationdate="20261209T171734Z">
+        <seg>Figura&lt;seq0&gt;32&lt;/seq0&gt;Um exemplo simples de gráfico de linhas</seg>
       </tuv>
     </tu>
     <tu>
@@ -64656,6 +64720,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250615T175226Z" creationid="tulio" creationdate="20250320T005435Z">
         <seg>Para obter informações mais detalhadas e instruções sobre arquivos de imagem e figuras, consulte o guia do usuário específico disponível para cada módulo do LibreOffice.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>For more detailed instructions about making a boxplot, see &lt;a0&gt;https://wiki.documentfoundation.org/Documentation/HowTo/Calc/BoxplotWithWhiskers&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171643Z" creationid="firelinux" creationdate="20261209T171643Z">
+        <seg>Para obter instruções mais detalhadas sobre como criar um boxplot, consulte&lt;a0&gt;https://wiki.documentfoundation.org/Documentation/HowTo/Calc/BoxplotWithWhiskers&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -74188,6 +74260,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If desired, you can remove or whiten the background on the &lt;f2&gt;Plane&lt;/f2&gt; tab.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171630Z" creationid="firelinux" creationdate="20261209T171630Z">
+        <seg>Se desejar, você pode remover ou clarear o fundo na aba &lt;f2&gt;Plano&lt;/f2&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If disabled, field names are assigned generated unique names.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250324T220816Z" creationid="olivier" creationdate="20250324T220816Z">
@@ -81755,7 +81835,6 @@
       </tuv>
     </tu>
     <tu>
-      <prop type="origin">MT:[MyMemory (máquina)]</prop>
       <tuv lang="en-US">
         <seg>In the now opened &lt;f2&gt;Negative (-)&lt;/f2&gt; box insert the difference between the 1st quartile and the minimum.</seg>
       </tuv>
@@ -95117,6 +95196,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>On the &lt;f1&gt;Borders&lt;/f1&gt; tab of the dialog, the Style should be set to Continuous and the thickness to 0.03 cm.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171526Z" creationid="firelinux" creationdate="20261209T171526Z">
+        <seg>Na aba &lt;f1&gt;Bordas&lt;/f1&gt; da caixa de diálogo, o Estilo deve ser definido como Contínuo e a espessura como 0,03 cm.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>On the &lt;f1&gt;Cross-references&lt;/f1&gt; tab (Figure &lt;t2&gt;31&lt;/t2&gt;), in the &lt;f3&gt;Type&lt;/f3&gt; list, select the type of item to be referenced (for example, &lt;f4&gt;Headings&lt;/f4&gt; or &lt;f5&gt;Figure&lt;/f5&gt;).</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250409T220449Z" creationid="timot" creationdate="20250409T220449Z">
@@ -103806,6 +103893,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Remove or apply the color white to the top stack with &lt;f0&gt;Format Data Series&lt;/f0&gt; in the context menu.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171249Z" creationid="firelinux" creationdate="20261209T171249Z">
+        <seg>Remova ou aplique a cor branca na pilha superior com&lt;f0&gt;Série de dados de formato&lt;/f0&gt; no menu de contexto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Remove personal information on saving</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250328T203205Z" creationid="olivier-tdf" creationdate="20250328T203205Z">
@@ -110014,6 +110109,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Select a single cell as the &lt;f0&gt;Output range&lt;/f0&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171845Z" creationid="firelinux" creationdate="20261209T171845Z">
+        <seg>Selecione uma única célula como a&lt;f0&gt;Faixa de saída&lt;/f0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Select a single data point by pausing, then clicking again.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260406T223829Z" creationid="vitor" creationdate="20260406T223829Z">
@@ -112342,6 +112445,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Select the row or column of source data.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171816Z" creationid="firelinux" creationdate="20261209T171816Z">
+        <seg>Selecione a linha ou coluna dos dados de origem.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Select the rows or columns on each side of the hidden row or column.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T194215Z" creationid="firelinux" creationdate="20260403T194215Z">
@@ -114178,6 +114289,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T193544Z" creationid="firelinux" creationdate="20260403T193544Z">
         <seg>Defina a cor para valores positivos e negativos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Set the configuration of the top whisker by performing steps similar to the described above.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171418Z" creationid="firelinux" creationdate="20261209T171418Z">
+        <seg>Defina a configuração da haste superior seguindo etapas semelhantes às descritas acima.</seg>
       </tuv>
     </tu>
     <tu>
@@ -117562,6 +117681,22 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250318T151057Z" creationid="olivier" creationdate="20250318T151057Z">
         <seg>Opções de espaçamento para parágrafos antes de tabelas de texto.&lt;br2/&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Sparklines</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171650Z" creationid="firelinux" creationdate="20261209T171650Z">
+        <seg>Minigráficos</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Sparklines are small, simple, cell-sized charts that convey the general shape of data variation within a dataset.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171702Z" creationid="firelinux" creationdate="20261209T171702Z">
+        <seg>Os sparklines são gráficos pequenos e simples, do tamanho de uma célula, que transmitem o formato geral da variação dos dados dentro de um conjunto de dados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -125059,6 +125194,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250325T194751Z" creationid="olivier" creationdate="20250325T194751Z">
         <seg>Os marcadores (alvos de referências) em arquivos PDF são definidos como áreas retangulares.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The box consists of the middle stack and the stack above it with the median separating the two stacks.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171429Z" creationid="firelinux" creationdate="20261209T171429Z">
+        <seg>A caixa consiste na pilha do meio e na pilha acima dela, com a linha mediana separando as duas pilhas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -140007,6 +140150,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To create a sparkline:</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171811Z" creationid="firelinux" creationdate="20261209T171811Z">
+        <seg>Para criar um gráfico de linhas:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To create a style, follow the procedure described in this section&lt;be0/&gt;.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260409T134523Z" creationid="timotheonb" creationdate="20260409T134523Z">
@@ -145763,6 +145914,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250701T111040Z" creationid="olivier-tdf" creationdate="20250701T111040Z">
         <seg>Normalmente, essa macro funciona da seguinte maneira:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Typically, sparklines are used to show variation over time and are usually drawn without axes or coordinates.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171713Z" creationid="firelinux" creationdate="20261209T171713Z">
+        <seg>Normalmente, os gráficos de linhas são usados para mostrar a variação ao longo do tempo e geralmente são desenhados sem eixos ou coordenadas.</seg>
       </tuv>
     </tu>
     <tu>
