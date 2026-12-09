@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE tmx SYSTEM "tmx11.dtd">
 <tmx version="1.1">
-  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_9a3f59119" segtype="sentence" srclang="en-US"/>
+  <header creationtool="OmegaT" o-tmf="OmegaT TMX" adminlang="EN-US" datatype="plaintext" creationtoolversion="6.1.1_0_ae571fb" segtype="sentence" srclang="en-US"/>
   <body>
 <!-- Default translations -->
     <tu>
@@ -81752,6 +81752,15 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261006T204314Z" creationid="olivier" creationdate="20261006T204314Z">
         <seg>Neste último caso, uma só cor será aplicada a todas as alterações feitas por esse autor.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="origin">MT:[MyMemory (máquina)]</prop>
+      <tuv lang="en-US">
+        <seg>In the now opened &lt;f2&gt;Negative (-)&lt;/f2&gt; box insert the difference between the 1st quartile and the minimum.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="olivier" changedate="20261209T003114Z" creationid="olivier" creationdate="20261209T003114Z">
+        <seg>Na caixa &lt;f2&gt;Negativo (-)&lt;/f2&gt; agora aberta, insira a diferença entre o 1º quartil e o mínimo.</seg>
       </tuv>
     </tu>
     <tu>
