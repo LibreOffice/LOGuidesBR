@@ -5752,10 +5752,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;f0&gt;Display X axis&lt;/f0&gt; – Check to show an X‑axis in the sparkline.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112906Z" creationid="timotheonb" creationdate="20261228T112906Z">
+        <seg>&lt;f0&gt;Exibir o eixo X&lt;/f0&gt; – marque a opção para exibir o eixo X no gráfico de linhas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;f0&gt;Display document title&lt;/f0&gt;: the PDF is shown with the document title in the reader title bar.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261109T123500Z" creationid="olivier" creationdate="20261109T123500Z">
         <seg>&lt;f0&gt;Exibir título do documento&lt;/f0&gt;: o PDF é mostrado com o título do documento na barra de título do leitor.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Display empty cells as&lt;/f0&gt; – &lt;f1&gt;Gap&lt;/f1&gt; (skips the missing data and shows a gap in the sequence), &lt;f2&gt;Zero&lt;/f2&gt; (displays the missing data as zero), or &lt;f3&gt;Span&lt;/f3&gt; (skips the missing data and draws a line to the next value).</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112617Z" creationid="timotheonb" creationdate="20261228T112617Z">
+        <seg>&lt;f0&gt;Exibir células vazias como&lt;/f0&gt; –&lt;f1&gt;Lacuna&lt;/f1&gt; (ignora os dados faltantes e mostra uma lacuna na sequência),&lt;f2&gt;Zero&lt;/f2&gt; (exibe os dados ausentes como zero), ou &lt;f3&gt;Expandir&lt;/f3&gt; (ignora os dados faltantes e desenha uma linha até o próximo valor).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Display hidden&lt;/f0&gt; – Check to show all data in the selected input range in the sparkline.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112633Z" creationid="timotheonb" creationdate="20261228T112633Z">
+        <seg>&lt;f0&gt;Exibir oculto&lt;/f0&gt; – marque a opção para exibir todos os dados no intervalo de entrada selecionado no gráfico de linhas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -7272,6 +7296,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;f0&gt;Input range&lt;/f0&gt; – The input data range for the sparkline.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112255Z" creationid="timotheonb" creationdate="20261228T112255Z">
+        <seg>&lt;f0&gt;Intervalo de entrada&lt;/f0&gt; – o intervalo de dados de entrada para o gráfico de linhas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;f0&gt;Input&lt;/f0&gt;: Used for data input.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260529T115315Z" creationid="timotheonb" creationdate="20260529T115315Z">
@@ -7580,6 +7612,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260821T174922Z" creationid="timotheonb" creationdate="20260821T174922Z">
         <seg>&lt;f0&gt;Estilo de linha&lt;/f0&gt;, &lt;f1&gt;Largura da linha&lt;/f1&gt;, &lt;f2&gt;Cor da linha&lt;/f2&gt; – define os atributos da borda ao redor da figura.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Line width&lt;/f0&gt; – Set the line width for line sparklines.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112531Z" creationid="timotheonb" creationdate="20261228T112531Z">
+        <seg>&lt;f0&gt;Espessura da linha&lt;/f0&gt; – define a largura da linha para os minigráficos de linhas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -8228,6 +8268,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260415T001820Z" creationid="firelinux" creationdate="20260415T001820Z">
         <seg>&lt;f0&gt;Contorno&lt;/f0&gt; – Exibe o contorno dos caracteres.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Output range&lt;/f0&gt; – The cell(s) where the sparkline(s) will be drawn.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112347Z" creationid="timotheonb" creationdate="20261228T112347Z">
+        <seg>&lt;f0&gt;Intervalo de saída&lt;/f0&gt; – a(s) célula(s) onde o(s) gráfico(s) de linhas serão desenhados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -8972,6 +9020,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261103T165501Z" creationid="olivier" creationdate="20261103T165501Z">
         <seg>&lt;f0&gt;Margem direita&lt;/f0&gt; – insira a quantidade de espaço a ser deixada entre a margem direita da página e a borda direita do cabeçalho ou rodapé.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Right-to-left&lt;/f0&gt; – By default, the sparkline will display the data from left to right for rows and top to bottom for columns.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112712Z" creationid="timotheonb" creationdate="20261228T112712Z">
+        <seg>&lt;f0&gt;Da direita para esquerda&lt;/f0&gt; – por padrão, o gráfico de linhas exibirá os dados da esquerda para a direita para as linhas e de cima para baixo para as colunas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -10496,6 +10552,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;f0&gt;Type&lt;/f0&gt; – Select the sparkline type: &lt;f1&gt;Line&lt;/f1&gt;, &lt;f2&gt;Column&lt;/f2&gt;, or &lt;f3&gt;Stacked&lt;/f3&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112421Z" creationid="timotheonb" creationdate="20261228T112421Z">
+        <seg>&lt;f0&gt;Tipo&lt;/f0&gt; – selecione o tipo de gráfico de linhas: &lt;f1&gt;Linha&lt;/f1&gt;, &lt;f2&gt;Coluna&lt;/f2&gt;, ou &lt;f3&gt;Empilhado&lt;/f3&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;f0&gt;Type&lt;/f0&gt; – displays the file type of the current document.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20251023T213046Z" creationid="timotheonb" creationdate="20251023T213046Z">
@@ -10668,6 +10732,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250530T205206Z" creationid="timotheonb" creationdate="20250530T205206Z">
         <seg>&lt;f0&gt;Variante&lt;/f0&gt; — se disponível, selecione uma variante de transição de slides nas opções disponíveis na lista suspensa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f0&gt;Vertical minimum&lt;/f0&gt;, &lt;f1&gt;Vertical maximum&lt;/f1&gt; – set the minimum and maximum values for the Y‑axis with options &lt;f2&gt;Individual&lt;/f2&gt;, &lt;f3&gt;Group&lt;/f3&gt; (see “&lt;bf4&gt;Creating multiple sparklines&lt;/bf4&gt;” &lt;bf5&gt;below&lt;/bf5&gt;), and &lt;f6&gt;Custom&lt;/f6&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113021Z" creationid="timotheonb" creationdate="20261228T113021Z">
+        <seg>&lt;f0&gt;Mínimo vertical&lt;/f0&gt;, &lt;f1&gt;máximo vertical&lt;/f1&gt; – define os valores mínimo e máximo para o eixo Y com as opções: &lt;f2&gt;Individual&lt;/f2&gt;,&lt;f3&gt;Grupo&lt;/f3&gt; (ver "&lt;bf4&gt;Criar vários minigráficos&lt;/bf4&gt;” &lt;bf5&gt;abaixo&lt;/bf5&gt;), e &lt;f6&gt;Personalizado&lt;/f6&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -11204,6 +11276,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260527T145256Z" creationid="timotheonb" creationdate="20260527T145256Z">
         <seg>&lt;f1&gt;Paisagem&lt;/f1&gt; – exibe e imprime a planilha com o papel orientado horizontalmente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;f1&gt;Marker&lt;/f1&gt; will set the default color for the data points in line sparklines only.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112844Z" creationid="timotheonb" creationdate="20261228T112844Z">
+        <seg>&lt;f1&gt;Marcador&lt;/f1&gt; define a cor padrão para os pontos de dados apenas em gráficos de linhas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -12524,6 +12604,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261012T160321Z" creationid="olivier" creationdate="20261012T160321Z">
         <seg>&lt;s0&gt;COLUNA sorting e filtering dialog&lt;/s0&gt;&lt;s1&gt;COLUNA sorting e filtering dialog&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Column sparkline example&lt;/s0&gt;&lt;s1&gt;Column sparkline example&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T134601Z" creationid="timotheonb" creationdate="20261228T134601Z">
+        <seg>&lt;s0&gt;Exemplo de minigráfico de colunas&lt;/s0&gt;&lt;s1&gt;Exemplo de minigráfico de colunas&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -14884,6 +14972,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="lucianacmota0808" changedate="20250701T210820Z" creationid="lucianacmota0808" creationdate="20250701T210820Z">
         <seg>&lt;s0&gt;Painel de linha no deque de Propriedades no&lt;/s0&gt; painel&lt;s1&gt; Linha da Barra Lateral no deque de Propriedades na Barra Lateral&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Line sparkline example&lt;/s0&gt;&lt;s1&gt;Line sparkline example&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122625Z" creationid="timotheonb" creationdate="20261228T122625Z">
+        <seg>&lt;s0&gt;Exemplo de minigráfico de linhas&lt;/s0&gt;&lt;s1&gt;Exemplo de minigráfico de linhas&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -20796,6 +20892,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260409T002206Z" creationid="vitor" creationdate="20260327T004635Z">
         <seg>Uma pequena visualização da variante selecionada é destacada com uma borda ao redor, como mostra a Figura &lt;t0&gt;3&lt;/t0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>A sparkline is limited to one cell.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113132Z" creationid="timotheonb" creationdate="20261228T113132Z">
+        <seg>Um minigráfico é limitado a uma única célula.</seg>
       </tuv>
     </tu>
     <tu>
@@ -30659,8 +30763,8 @@
       <tuv lang="en-US">
         <seg>Calc displays the Sparkline Properties dialog, configured for sparkline creation (Figure  &lt;t0&gt;33&lt;/t0&gt;).</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171840Z" creationid="firelinux" creationdate="20261209T171840Z">
-        <seg>O Calc exibe a caixa de diálogo Propriedades do Sparkline, configurada para a criação de sparklines (Figura&lt;t0&gt;33&lt;/t0&gt;).</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T111903Z" creationid="firelinux" creationdate="20261209T171840Z">
+        <seg>O Calc exibe a caixa de diálogo Propriedades do Sparkline, configurada para a criação de minigráficos (Figura&lt;t0&gt;33&lt;/t0&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -33689,6 +33793,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Checking this box will reverse the display order.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112722Z" creationid="timotheonb" creationdate="20261228T112722Z">
+        <seg>Marcar esta caixa inverterá a ordem de exibição.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Checks or clears an empty checkbox.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250303T134137Z" creationid="olivier-tdf" creationdate="20250303T134137Z">
@@ -35035,8 +35147,8 @@
       <tuv lang="en-US">
         <seg>Click &lt;f0&gt;OK&lt;/f0&gt; to close the Sparkline Properties dialog and create the sparkline.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261210T214708Z" creationid="timotheonb" creationdate="20261210T214708Z">
-        <seg>Clique em &lt;f0&gt;OK&lt;/f0&gt; para fechar a caixa de diálogo Propriedades do Sparkline e criar o sparkline.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112021Z" creationid="timotheonb" creationdate="20261210T214708Z">
+        <seg>Clique em &lt;f0&gt;OK&lt;/f0&gt; para fechar a caixa de diálogo Propriedades do  e criar o minigráfico.</seg>
       </tuv>
     </tu>
     <tu>
@@ -40553,6 +40665,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Colors</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112727Z" creationid="timotheonb" creationdate="20261228T112727Z">
+        <seg>Cores</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Colors are assigned to data series in order, from left to right and top to bottom.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260404T195953Z" creationid="vitor" creationdate="20260404T195953Z">
@@ -40581,6 +40701,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260412T113502Z" creationid="vitor" creationdate="20260412T113502Z">
         <seg>Colore objetos como setas, formas e textos explicativos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Column</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T134544Z" creationid="timotheonb" creationdate="20261228T134544Z">
+        <seg>Coluna</seg>
       </tuv>
     </tu>
     <tu>
@@ -40645,6 +40773,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261012T160401Z" creationid="olivier" creationdate="20261012T160401Z">
         <seg>Caixa de diálogo de ordenação e filtragem de colunas</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Column sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T134616Z" creationid="timotheonb" creationdate="20261228T134616Z">
+        <seg>Exemplo de minigráfico de colunas</seg>
       </tuv>
     </tu>
     <tu>
@@ -40963,8 +41099,8 @@
       <tuv lang="en-US">
         <seg>Complete the remainder of the Sparkline Properties dialog, as required for the new sparkline.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171904Z" creationid="firelinux" creationdate="20261209T171904Z">
-        <seg>Preencha o restante da caixa de diálogo Propriedades do Sparkline, conforme necessário para o novo sparkline.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T111918Z" creationid="firelinux" creationdate="20261209T171904Z">
+        <seg>Preencha o restante da caixa de diálogo Propriedades do Sparkline, conforme necessário para o novo minigráfico.</seg>
       </tuv>
     </tu>
     <tu>
@@ -49205,8 +49341,8 @@
       <tuv lang="en-US">
         <seg>Dynamic charts: a wide range of 2D, 3D charts, and sparklines</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20250724T213200Z" creationid="timotheonb" creationdate="20250724T213200Z">
-        <seg>Gráficos dinâmicos: uma ampla gama de gráficos 2D, 3D e **sparklines**</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T111749Z" creationid="timotheonb" creationdate="20250724T213200Z">
+        <seg>Gráficos dinâmicos: uma ampla gama de gráficos 2D, 3D e minigráficos</seg>
       </tuv>
     </tu>
     <tu>
@@ -57651,6 +57787,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;33&lt;/seq0&gt;: Sparkline Properties dialog (sparkline creation)</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112206Z" creationid="timotheonb" creationdate="20261228T112206Z">
+        <seg>Figura&lt;seq0&gt;33&lt;/seq0&gt;: Diálogo Propriedades do minigráfico (criação de minigráfico)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;34&lt;/seq0&gt;: Axis formatting dialog – Numbers tab</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260405T234114Z" creationid="vitor" creationdate="20260405T234114Z">
@@ -57671,6 +57815,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20260925T120029Z" creationid="olivier" creationdate="20260925T120029Z">
         <seg>Figura &lt;seq0&gt;34&lt;/seq0&gt;: Aba Formulário</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;34&lt;/seq0&gt;: Line sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122638Z" creationid="timotheonb" creationdate="20261228T122638Z">
+        <seg>Figura&lt;seq0&gt;34&lt;/seq0&gt;: exemplo de minigráfico de linhas</seg>
       </tuv>
     </tu>
     <tu>
@@ -57711,6 +57863,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250530T112509Z" creationid="timotheonb" creationdate="20250530T112509Z">
         <seg>Figura &lt;seq0&gt;35&lt;/seq0&gt;: Caixa de diálogo Slides mestres disponíveis</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;35&lt;/seq0&gt;: Column sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T134610Z" creationid="timotheonb" creationdate="20261228T134610Z">
+        <seg>Figura&lt;seq0&gt;35&lt;/seq0&gt;Exemplo de minigráfico de colunas</seg>
       </tuv>
     </tu>
     <tu>
@@ -60157,8 +60317,8 @@
       <tuv lang="en-US">
         <seg>Figure &lt;t0&gt;31&lt;/t0&gt;&lt;s1/&gt;shows a stacked column chart in rows of minimum, 1st quartile, median, 3rd quartile, maximum (with no legend), together with a box plot with whiskers constructed from that column chart.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261125T114307Z" creationid="timotheonb" creationdate="20261124T103647Z">
-        <seg>Figura &lt;t0&gt;31&lt;/t0&gt;&lt;s1/&gt; mostra um gráfico de colunas empilhadas com as linhas indicando o mínimo, o primeiro quartil, a mediana, o terceiro quartil e o máximo (sem legenda), juntamente com um diagrama de caixa com limites construído a partir desse gráfico de colunas.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112144Z" creationid="timotheonb" creationdate="20261124T103647Z">
+        <seg>Figura &lt;t0&gt;31&lt;/t0&gt;&lt;s1/&gt; mostra um gráfico de colunas empilhadas com as linhas indicando o mínimo, o 1º quartil, a mediana, o 3º quartil e o máximo (sem legenda), juntamente com um diagrama de caixa com limites construído a partir desse gráfico de colunas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65984,6 +66144,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260405T115132Z" creationid="vitor" creationdate="20260405T115132Z">
         <seg>Para alguns tipos de gráficos, opções adicionais podem estar disponíveis:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>For sparkline creation, the Sparkline Properties dialog provides the following fields:</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112233Z" creationid="timotheonb" creationdate="20261228T112233Z">
+        <seg>Para a criação de um minigráfico, a caixa de diálogo Propriedades do minigráfico fornece os seguintes campos:</seg>
       </tuv>
     </tu>
     <tu>
@@ -76524,6 +76692,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If the sparkline cell is merged into other cells, the sparkline will remain the same size as in the original cell, but the option to modify the sparkline’s formatting will be lost until the cell is unmerged.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113211Z" creationid="timotheonb" creationdate="20261228T113211Z">
+        <seg>Se a célula do minigráfico for mesclada com outras células, manterá o mesmo tamanho da célula original, mas a opção de modificar a formatação do minigráfico será perdida até que a célula seja desmesclada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If the spreadsheet has been modified and saved by another user since you opened it, one of the following will occur:</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20251019T133136Z" creationid="olivier" creationdate="20251019T133136Z">
@@ -76968,6 +77144,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261004T135133Z" creationid="olivier" creationdate="20261004T135133Z">
         <seg>Se esses campos estiverem em branco, o nome do autor aparecerá como "Autor desconhecido".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If unchecked, hidden data will be ignored.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112640Z" creationid="timotheonb" creationdate="20261228T112640Z">
+        <seg>Se não estiver selecionada, a opção de ocultar dados será ignorada.</seg>
       </tuv>
     </tu>
     <tu>
@@ -87924,6 +88108,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Line</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122601Z" creationid="timotheonb" creationdate="20261228T122601Z">
+        <seg>Linha</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Line Break</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260722T002925Z" creationid="vitor" creationdate="20260722T002925Z">
@@ -88040,6 +88232,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="lucianacmota0808" changedate="20250701T210920Z" creationid="lucianacmota0808" creationdate="20250701T210920Z">
         <seg>Painel de linha no deque de Propriedades na Barra Lateral</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Line sparkline example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122647Z" creationid="timotheonb" creationdate="20261228T122647Z">
+        <seg>Exemplo de minigráfico de linhas</seg>
       </tuv>
     </tu>
     <tu>
@@ -114349,6 +114549,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Set the main color for the &lt;f0&gt;Series&lt;/f0&gt; of values and check and select colors for various value types to display in the sparkline.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112808Z" creationid="timotheonb" creationdate="20261228T112808Z">
+        <seg>Define a cor principal para a &lt;f0&gt;Série&lt;/f0&gt; de valores e verificar e selecionar cores para vários tipos de valores a serem exibidos no gráfico de linhas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Set the margins, spacing, and height for the header or footer.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250209T201803Z" creationid="olivier-tdf" creationdate="20250209T201803Z">
@@ -115849,6 +116057,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260408T004407Z" creationid="vitor" creationdate="20260408T004407Z">
         <seg>Mostrado com a equação polinomial na Figura &lt;t0&gt;49&lt;/t0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Shows a bar for each data value.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T134551Z" creationid="timotheonb" creationdate="20261228T134551Z">
+        <seg>Exibe uma barra para cada valor de dados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -117709,6 +117925,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Sparkline Properties dialog (sparkline creation)</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112213Z" creationid="timotheonb" creationdate="20261228T112213Z">
+        <seg>Diálogo Propriedades do minigráfico (criação de minigráfico)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Sparklines</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171650Z" creationid="firelinux" creationdate="20261209T171650Z">
@@ -117719,8 +117943,8 @@
       <tuv lang="en-US">
         <seg>Sparklines are small, simple, cell-sized charts that convey the general shape of data variation within a dataset.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20261209T171702Z" creationid="firelinux" creationdate="20261209T171702Z">
-        <seg>Os sparklines são gráficos pequenos e simples, do tamanho de uma célula, que transmitem o formato geral da variação dos dados dentro de um conjunto de dados.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T111852Z" creationid="firelinux" creationdate="20261209T171702Z">
+        <seg>Os minigráaficos são gráficos pequenos e simples, do tamanho de uma célula, que transmitem o formato geral da variação dos dados dentro de um conjunto de dados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -119321,6 +119545,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20250701T154207Z" creationid="firelinux" creationdate="20250701T154207Z">
         <seg>Linhas retas</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Straight lines are drawn connecting data values.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122607Z" creationid="timotheonb" creationdate="20261228T122607Z">
+        <seg>Linhas retas são traçadas conectando os valores dos dados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -124890,6 +125122,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T103214Z" creationid="olivier" creationdate="20261025T103109Z">
         <seg>Insere tudo o que está na célula de endereço A1.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The adjacent numeric input fields are available only when the &lt;f7&gt;Custom&lt;/f7&gt; option is selected in the corresponding menu.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113112Z" creationid="timotheonb" creationdate="20261228T113112Z">
+        <seg>Os campos de entrada numérica adjacentes estão disponíveis somente quando a opção &lt;f7&gt;Personalizado&lt;/f7&gt; estiver selecionada no menu correspondente.</seg>
       </tuv>
     </tu>
     <tu>
@@ -133718,6 +133958,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>There are three types of sparkline – line, column, and stacked.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T122557Z" creationid="timotheonb" creationdate="20261228T122557Z">
+        <seg>Existem três tipos de minigráficos: de linha, de coluna e empilhado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>There are three ways to change the sorting order:</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261012T154802Z" creationid="olivier" creationdate="20261012T154802Z">
@@ -134554,6 +134802,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261103T160645Z" creationid="olivier" creationdate="20261103T160645Z">
         <seg>Essas opções são descritas a seguir.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>These options are described further in the “&lt;bf4&gt;Types of sparkline&lt;/bf4&gt;” section &lt;bf5&gt;below&lt;/bf5&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112455Z" creationid="timotheonb" creationdate="20261228T112455Z">
+        <seg>Essas opções são descritas com mais detalhes na seção “&lt;bf4&gt;Tipos de minigráficos&lt;/bf4&gt;" &lt;bf5&gt;abaixo&lt;/bf5&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -138042,6 +138298,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250609T131905Z" creationid="timotheonb" creationdate="20250609T131905Z">
         <seg>Este site também inclui temas de versões anteriores do LibreOffice que não são mais instalados quando versões mais recentes do LibreOffice são instaladas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>This will be auto-populated if you selected a data range before creating the sparkline.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T112314Z" creationid="timotheonb" creationdate="20261228T112314Z">
+        <seg>Este campo será preenchido automaticamente se você tiver selecionado um intervalo de dados antes de criar o gráfico de linhas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -141794,6 +142058,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20260924T184439Z" creationid="olivier" creationdate="20260924T184406Z">
         <seg>Para aumentar a legibilidade deste capítulo, as capturas de tela das abas foram tiradas usando uma janela relativamente pequena do Calc.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To increase the size of the sparkline, increase the size of the cell.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113138Z" creationid="timotheonb" creationdate="20261228T113138Z">
+        <seg>Para aumentar o tamanho do gráfico de linhas, aumente o tamanho da célula.</seg>
       </tuv>
     </tu>
     <tu>
@@ -145930,6 +146202,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T185032Z" creationid="firelinux" creationdate="20260403T185032Z">
         <seg>Tipos de formatação condicional</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Types of sparkline</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261228T113222Z" creationid="timotheonb" creationdate="20261228T113222Z">
+        <seg>Tipos de minigráficos</seg>
       </tuv>
     </tu>
     <tu>
