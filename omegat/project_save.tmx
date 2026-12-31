@@ -16562,8 +16562,8 @@
       <tuv lang="en-US">
         <seg>&lt;s0&gt;Sidebar&lt;/s0&gt;&lt;s1&gt;Sidebar&lt;/s1&gt;</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T001852Z" creationid="firelinux" creationdate="20250907T001852Z">
-        <seg>&lt;s0&gt;Barra Lateral&lt;/s0&gt;&lt;s1&gt;Barra Lateral&lt;/s1&gt;</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T001852Z">
+        <seg>&lt;s0&gt;Barra lateral&lt;/s0&gt;&lt;s1&gt;Barra lateral&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -19130,8 +19130,8 @@
       <tuv lang="en-US">
         <seg>=GETPIVOTDATA(Pivot Table; Constraints)</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20261013T095042Z" creationid="olivier" creationdate="20261013T095042Z">
-        <seg>INFODADOSTABELADINÂMICA(Tabela Dinâmica; Restrições)</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="olivier" creationdate="20261013T095042Z">
+        <seg>INFODADOSTABELADINÂMICA(Tabela dinâmica; Restrições)</seg>
       </tuv>
     </tu>
     <tu>
@@ -20716,6 +20716,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165323Z" creationid="firelinux" creationdate="20260403T165323Z">
         <seg>Uma expressão regular é uma sequência de caracteres que define um padrão de texto a ser correspondido.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>A related tool, the Pivot Table, is not discussed here due to its complexity, which warrants a dedicated chapter.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="timotheonb" creationdate="20261231T182337Z">
+        <seg>Uma ferramenta relacionada, a Tabela dinâmica, não será abordada aqui devido à sua complexidade, que justifica um capítulo dedicado a ela.</seg>
       </tuv>
     </tu>
     <tu>
@@ -30291,8 +30299,8 @@
       <tuv lang="en-US">
         <seg>Calc Guide 26.2 - Chapter 10, Using Pivot Tables</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20261008T173735Z" creationid="olivier" creationdate="20261008T173735Z">
-        <seg>Calc Guide 26.2 - Capítulo 10, Tabelas Dinâmicas</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182607Z" creationid="olivier" creationdate="20261008T173735Z">
+        <seg>Calc Guide 26.2 - Capítulo 10, Tabelas dinâmicas</seg>
       </tuv>
     </tu>
     <tu>
@@ -49677,8 +49685,8 @@
       <tuv lang="en-US">
         <seg>Each deck has a corresponding icon on the &lt;f8&gt;Tab&lt;/f8&gt; panel to the right of the Sidebar, allowing you to switch between them.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T000858Z" creationid="firelinux" creationdate="20250907T000858Z">
-        <seg>Cada deque tem um ícone correspondente no painel &lt;f8&gt;Tab&lt;/f8&gt; à direita da Barra Lateral, permitindo que você alterne entre eles.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T000858Z">
+        <seg>Cada deque tem um ícone correspondente no painel &lt;f8&gt;Tab&lt;/f8&gt; à direita da Barra lateral, permitindo que você alterne entre eles.</seg>
       </tuv>
     </tu>
     <tu>
@@ -53837,8 +53845,8 @@
       <tuv lang="en-US">
         <seg>Extensions can be installed from some other places in Calc, such as the &lt;f0&gt;Gallery&lt;/f0&gt; on the Sidebar, the &lt;f1&gt;Templates&lt;/f1&gt; dialog, the &lt;f2&gt;Languages and Locales &gt; Writing Aids&lt;/f2&gt; page of the &lt;f3&gt;Tools &gt; Options&lt;/f3&gt; dialog and the &lt;f4&gt;Icon Style &lt;/f4&gt;section in the &lt;f5&gt;View&lt;/f5&gt; page of the &lt;f6&gt;Tools &gt; Options&lt;/f6&gt; dialog.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20261008T132843Z" creationid="olivier" creationdate="20261008T132843Z">
-        <seg>Extensões podem ser instaladas a partir de alguns outros lugares no Calc, como a &lt;f0&gt;Galeria&lt;/f0&gt; na Barra Lateral, a caixa de diálogo &lt;f1&gt;Modelos&lt;/f1&gt;, a página &lt;f2&gt;Idiomas e Localidades &gt; Recursos para redação&lt;/f2&gt; da caixa de diálogo &lt;f3&gt;Ferramentas &gt; Opções&lt;/f3&gt; e a seção &lt;f4&gt;Estilo de Ícone &lt;/f4&gt;na página &lt;f5&gt;Exibir&lt;/f5&gt; da caixa de diálogo &lt;f6&gt;Ferramentas &gt; Opções&lt;/f6&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="olivier" creationdate="20261008T132843Z">
+        <seg>Extensões podem ser instaladas a partir de alguns outros lugares no Calc, como a &lt;f0&gt;Galeria&lt;/f0&gt; na Barra lateral, a caixa de diálogo &lt;f1&gt;Modelos&lt;/f1&gt;, a página &lt;f2&gt;Idiomas e Localidades &gt; Recursos para redação&lt;/f2&gt; da caixa de diálogo &lt;f3&gt;Ferramentas &gt; Opções&lt;/f3&gt; e a seção &lt;f4&gt;Estilo de Ícone &lt;/f4&gt;na página &lt;f5&gt;Exibir&lt;/f5&gt; da caixa de diálogo &lt;f6&gt;Ferramentas &gt; Opções&lt;/f6&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -60077,8 +60085,8 @@
       <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;8&lt;/seq0&gt;: Sidebar Properties deck with chart selected (left) and in edit mode (right)</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="vitor" changedate="20260416T235046Z" creationid="vitor" creationdate="20260329T121350Z">
-        <seg>Figura &lt;seq0&gt;8&lt;/seq0&gt;: Painel de Propriedades Barra Lateral com gráfico selecionado (à esquerda) e em modo de edição (à direita)</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="vitor" creationdate="20260329T121350Z">
+        <seg>Figura &lt;seq0&gt;8&lt;/seq0&gt;: Painel de Propriedades Barra lateral com gráfico selecionado (à esquerda) e em modo de edição (à direita)</seg>
       </tuv>
     </tu>
     <tu>
@@ -73110,8 +73118,8 @@
       <tuv lang="en-US">
         <seg>However, the Sidebar is context-sensitive and the number of decks and the content of each may change when you select objects such as images or charts.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T000958Z" creationid="firelinux" creationdate="20250907T000958Z">
-        <seg>No entanto, a Barra Lateral é sensível ao contexto e o número de deques e o conteúdo de cada um podem mudar quando você seleciona objetos como imagens ou gráficos.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T000958Z">
+        <seg>No entanto, a Barra lateral é sensível ao contexto e o número de deques e o conteúdo de cada um podem mudar quando você seleciona objetos como imagens ou gráficos.</seg>
       </tuv>
     </tu>
     <tu>
@@ -122480,8 +122488,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>The &lt;f0&gt;Filter&lt;/f0&gt; button is available only if the &lt;f1&gt;Add filter&lt;/f1&gt; option on the Pivot Table Layout dialog is selected.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20261013T093127Z" creationid="olivier" creationdate="20261013T093127Z">
-        <seg>O botão &lt;f0&gt;Filtro&lt;/f0&gt; está disponível apenas se a opção &lt;f1&gt;Adicionar filtro&lt;/f1&gt; na caixa de diálogo Leiaute da Tabela Dinâmica for selecionada.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="olivier" creationdate="20261013T093127Z">
+        <seg>O botão &lt;f0&gt;Filtro&lt;/f0&gt; está disponível apenas se a opção &lt;f1&gt;Adicionar filtro&lt;/f1&gt; na caixa de diálogo Leiaute da Tabela dinâmica for selecionada.</seg>
       </tuv>
     </tu>
     <tu>
@@ -122504,8 +122512,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>The &lt;f0&gt;Functions&lt;/f0&gt; deck contains a list of Calc’s many functions organized by category.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T002611Z" creationid="firelinux" creationdate="20250907T002546Z">
-        <seg>O deck &lt;f0&gt;Funções&lt;/f0&gt; contém uma lista das muitas funções do Calc organizadas por categoria.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182347Z" creationid="firelinux" creationdate="20250907T002546Z">
+        <seg>O deque &lt;f0&gt;Funções&lt;/f0&gt; contém uma lista das muitas funções do Calc organizadas por categoria.</seg>
       </tuv>
     </tu>
     <tu>
@@ -124960,8 +124968,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>The Sidebar (Figure &lt;t0&gt;5&lt;/t0&gt;) is a mixture of toolbar and dialog.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250906T235952Z" creationid="firelinux" creationdate="20250906T235952Z">
-        <seg>A Barra Lateral (Figura &lt;t0&gt;5&lt;/t0&gt;) é uma mistura de barra de ferramentas e caixa de diálogo.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250906T235952Z">
+        <seg>A Barra lateral (Figura &lt;t0&gt;5&lt;/t0&gt;) é uma mistura de barra de ferramentas e caixa de diálogo.</seg>
       </tuv>
     </tu>
     <tu>
@@ -125008,8 +125016,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>The Sidebar on the left in Figure &lt;t0&gt;8&lt;/t0&gt;&lt;s1/&gt;shows the Properties deck when a chart is selected (by clicking on it once).</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="vitor" changedate="20260329T121532Z" creationid="vitor" creationdate="20260329T121532Z">
-        <seg>A Barra Lateral à esquerda da Figura &lt;t0&gt;8&lt;/t0&gt;&lt;s1/&gt; mostra o Painel de propriedades quando o gráfico esta selecionado (ao clica-lo uma única vez).</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="vitor" creationdate="20260329T121532Z">
+        <seg>A Barra lateral à esquerda da Figura &lt;t0&gt;8&lt;/t0&gt;&lt;s1/&gt; mostra o Painel de propriedades quando o gráfico esta selecionado (ao clica-lo uma única vez).</seg>
       </tuv>
     </tu>
     <tu>
@@ -134168,8 +134176,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>Then select &lt;f0&gt;Insert &gt; Pivot Table&lt;/f0&gt; on the Menu bar, or select &lt;f1&gt;Data &gt; Pivot Table &gt; Insert or Edit&lt;/f1&gt; on the Menu bar, or click the &lt;f2&gt;Insert or Edit Pivot Table&lt;/f2&gt; icon on the Standard toolbar, or right-click in any cell of the pivot table and select the &lt;f3&gt;Properties&lt;/f3&gt; option in the context menu.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T141557Z" creationid="olivier" creationdate="20261011T095422Z">
-        <seg>Então selecione &lt;f0&gt;Inserir &gt; Tabela Dinâmica&lt;/f0&gt; na Barra de menus ou selecione &lt;f1&gt;Dados &gt; Tabela Dinâmica &gt; Inserir ou Editar&lt;/f1&gt; na Barra de menus ou clique no ícone &lt;f2&gt;Inserir ou editar tabela dinâmica&lt;/f2&gt; na barra de ferramentas padrão, ou clique com o botão direito em qualquer célula da tabela dinâmica e selecione a opção &lt;f3&gt;Propriedades&lt;/f3&gt; no menu de contexto.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="olivier" creationdate="20261011T095422Z">
+        <seg>Então selecione &lt;f0&gt;Inserir &gt; Tabela dinâmica&lt;/f0&gt; na Barra de menus ou selecione &lt;f1&gt;Dados &gt; Tabela dinâmica &gt; Inserir ou Editar&lt;/f1&gt; na Barra de menus ou clique no ícone &lt;f2&gt;Inserir ou editar tabela dinâmica&lt;/f2&gt; na barra de ferramentas padrão, ou clique com o botão direito em qualquer célula da tabela dinâmica e selecione a opção &lt;f3&gt;Propriedades&lt;/f3&gt; no menu de contexto.</seg>
       </tuv>
     </tu>
     <tu>
@@ -138848,8 +138856,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>This will open the Pivot Table Layout dialog (Figure &lt;t1&gt;4&lt;/t1&gt;).</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20261013T091556Z" creationid="olivier" creationdate="20261013T091556Z">
-        <seg>Isso abrirá a caixa de diálogo Layout da Tabela Dinâmica (Figura &lt;t1&gt;4&lt;/t1&gt;).</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="olivier" creationdate="20261013T091556Z">
+        <seg>Isso abrirá a caixa de diálogo Layout da Tabela dinâmica (Figura &lt;t1&gt;4&lt;/t1&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -142448,8 +142456,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>To hide the Sidebar, or reveal it if already hidden, click on the left edge &lt;f0&gt;Hide/Show&lt;/f0&gt; button.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T002814Z" creationid="firelinux" creationdate="20250907T002814Z">
-        <seg>Para ocultar a Barra Lateral ou revelá-la, se já estiver oculta, clique no botão &lt;f0&gt;Ocultar/Mostrar&lt;/f0&gt; na borda esquerda.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T002814Z">
+        <seg>Para ocultar a Barra lateral ou revelá-la, se já estiver oculta, clique no botão &lt;f0&gt;Ocultar/Mostrar&lt;/f0&gt; na borda esquerda.</seg>
       </tuv>
     </tu>
     <tu>
@@ -143960,8 +143968,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>To refresh the pivot table (and thus the pivot chart), click in any cell within the pivot table and select &lt;f0&gt;Data &gt; Pivot Table &gt; Refresh&lt;/f0&gt; on the Menu bar or select &lt;f1&gt;Refresh&lt;/f1&gt; in the context menu.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T141557Z" creationid="olivier" creationdate="20261013T100850Z">
-        <seg>Para atualizar a tabela dinâmica (e, portanto, o gráfico dinâmico), clique em qualquer célula dentro a tabela dinâmica e selecione &lt;f0&gt;Dados &gt; Tabela Dinâmica &gt; Atualizar&lt;/f0&gt; na Barra de menus ou selecione &lt;f1&gt;Atualizar&lt;/f1&gt; no menu de contexto.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182728Z" creationid="olivier" creationdate="20261013T100850Z">
+        <seg>Para atualizar a tabela dinâmica (e, portanto, o gráfico dinâmico), clique em qualquer célula dentro a tabela dinâmica e selecione &lt;f0&gt;Dados &gt; Tabela dinâmica &gt; Atualizar&lt;/f0&gt; na Barra de menus ou selecione &lt;f1&gt;Atualizar&lt;/f1&gt; no menu de contexto.</seg>
       </tuv>
     </tu>
     <tu>
@@ -145184,8 +145192,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>To the right side of the title bar of each open deck is a &lt;f0&gt;Close Sidebar Deck&lt;/f0&gt; button, which closes the deck to leave only the Tab bar of the Sidebar open.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T002713Z" creationid="firelinux" creationdate="20250907T002713Z">
-        <seg>No lado direito da barra de título de cada deque aberto há um botão &lt;f0&gt;Fechar deque da Barra Lateral&lt;/f0&gt;, que fecha o deque para deixar apenas a barra de Abas da Barra Lateral aberta.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T002713Z">
+        <seg>No lado direito da barra de título de cada deque aberto há um botão &lt;f0&gt;Fechar deque da Barra lateral&lt;/f0&gt;, que fecha o deque para deixar apenas a barra de Abas da Barra lateral aberta.</seg>
       </tuv>
     </tu>
     <tu>
@@ -146072,8 +146080,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>To adjust the deck width, drag on the left edge of the Sidebar.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T002834Z" creationid="firelinux" creationdate="20250907T002834Z">
-        <seg>Para ajustar a largura do deque, arraste a borda esquerda da Barra Lateral.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T002834Z">
+        <seg>Para ajustar a largura do deque, arraste a borda esquerda da Barra lateral.</seg>
       </tuv>
     </tu>
     <tu>
@@ -152560,8 +152568,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>When entering or editing data in cells, the Sidebar consists of five decks: &lt;f3&gt;Properties&lt;/f3&gt;, &lt;f4&gt;Styles&lt;/f4&gt;, &lt;f5&gt;Gallery&lt;/f5&gt;, &lt;f6&gt;Navigator&lt;/f6&gt;, and &lt;f7&gt;Functions&lt;/f7&gt;.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T000743Z" creationid="firelinux" creationdate="20250907T000743Z">
-        <seg>Ao inserir ou editar dados em células, a Barra Lateral consiste em cinco baralhos: &lt;f3&gt;Propriedades&lt;/f3&gt;, &lt;f4&gt;Estilos&lt;/f4&gt;, &lt;f5&gt;Galeria&lt;/f5&gt;, &lt;f6&gt;Navegador&lt;/f6&gt; e &lt;f7&gt;Funções&lt;/f7&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="firelinux" creationdate="20250907T000743Z">
+        <seg>Ao inserir ou editar dados em células, a Barra lateral consiste em cinco deques: &lt;f3&gt;Propriedades&lt;/f3&gt;, &lt;f4&gt;Estilos&lt;/f4&gt;, &lt;f5&gt;Galeria&lt;/f5&gt;, &lt;f6&gt;Navegador&lt;/f6&gt; e &lt;f7&gt;Funções&lt;/f7&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -153168,8 +153176,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>When switching to this user interface variant, Calc automatically opens the Sidebar if it is not already open.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20260830T142639Z" creationid="olivier" creationdate="20260830T142639Z">
-        <seg>Ao mudar para esta variante da interface do usuário, o Calc abre automaticamente a Barra Lateral se ainda não estiver aberta.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182446Z" creationid="olivier" creationdate="20260830T142639Z">
+        <seg>Ao mudar para esta variante da interface do usuário, o Calc abre automaticamente a Barra lateral se ainda não estiver aberta.</seg>
       </tuv>
     </tu>
     <tu>
