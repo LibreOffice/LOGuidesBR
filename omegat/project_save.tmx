@@ -10898,8 +10898,8 @@
       <tuv lang="en-US">
         <seg>&lt;f0&gt;What’s This?&lt;/f0&gt; – For quick tips when a toolbar is visible, place the mouse pointer over any of the icons to see a small box (“tooltip”) with a brief explanation of the icon’s function.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="olivier" changedate="20250725T114426Z" creationid="olivier" creationdate="20250725T114426Z">
-        <seg>&lt;f0&gt;O que é isso?&lt;/f0&gt; – Para obter dicas rápidas quando uma barra de ferramentas estiver visível, coloque o ponteiro do mouse sobre qualquer um dos ícones para ver uma pequena caixa ("dica de ferramenta") com uma breve explicação da função do ícone.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T182939Z" creationid="olivier" creationdate="20250725T114426Z">
+        <seg>&lt;f0&gt;O que é isso?&lt;/f0&gt; – Para dicas rápidas quando uma barra de ferramentas estiver visível, coloque o ponteiro do mouse sobre qualquer um dos ícones para ver uma pequena caixa ("dica de ferramenta") com uma breve explicação da função do ícone.</seg>
       </tuv>
     </tu>
     <tu>
@@ -24736,6 +24736,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Alternatively, select a named range from the drop-down list to the left of the field.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T190220Z" creationid="timotheonb" creationdate="20261231T190040Z">
+        <seg>Como alternativa, selecione um intervalo nomeado na lista suspensa à esquerda do campo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Alternatively, select an AutoLayout text box on a slide.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250514T174046Z" creationid="timotheonb" creationdate="20250514T174046Z">
@@ -30683,8 +30691,8 @@
       <tuv lang="en-US">
         <seg>Calc can save spreadsheets in a range of formats and also export spreadsheets to PDF and XHTML file formats; see Chapter 8, Printing, Exporting, Emailing, and Signing, for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250909T012955Z" creationid="firelinux" creationdate="20250909T012955Z">
-        <seg>O Calc pode salvar planilhas em vários formatos e também exportar planilhas para formatos de arquivo PDF e XHTML; consulte o Capítulo 8, Impressão, Exportação, E-mail e Assinatura, para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183212Z" creationid="firelinux" creationdate="20250909T012955Z">
+        <seg>O Calc pode salvar planilhas em vários formatos e também exportar planilhas para formatos de arquivo PDF e XHTML; consulte o Capítulo 8, Impressão, Exportação, E-mail e Assinatura, para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
@@ -34681,6 +34689,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Click &lt;f0&gt;Add&lt;/f0&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T190324Z" creationid="timotheonb" creationdate="20261231T190202Z">
+        <seg>Clique em &lt;f0&gt;Adicionar&lt;/f0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Click &lt;f0&gt;Apply Style&lt;/f0&gt;.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260409T130317Z" creationid="timotheonb" creationdate="20260409T130317Z">
@@ -38193,6 +38209,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Click on the &lt;f0&gt;Source data ranges &lt;/f0&gt;field, then type a reference to a source data range, a named range, or select it with the mouse.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T185925Z" creationid="timotheonb" creationdate="20261231T185925Z">
+        <seg>Clique no campo &lt;f0&gt;Intervalos de dados&lt;/f0&gt; de origem e digite uma referência a um intervalo de dados de origem, um intervalo nomeado ou selecione-o com o mouse.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Click on the &lt;f0&gt;Titles&lt;/f0&gt; icon on the Formatting toolbar.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260329T225410Z" creationid="vitor" creationdate="20260329T225410Z">
@@ -41653,6 +41677,22 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250109T192543Z" creationid="olivier-tdf" creationdate="20250109T192543Z">
         <seg>Interface de usuário consistente</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidate dialog</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184420Z" creationid="timotheonb" creationdate="20261231T184420Z">
+        <seg>Caixa de diálogo Consolidar</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidating data</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184424Z" creationid="timotheonb" creationdate="20261231T184424Z">
+        <seg>Consolidar dados</seg>
       </tuv>
     </tu>
     <tu>
@@ -62429,8 +62469,8 @@
       <tuv lang="en-US">
         <seg>For a detailed list, see the application Help and Appendix A (Keyboard Shortcuts) to this guide.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20260416T220706Z" creationid="firelinux" creationdate="20250728T134520Z">
-        <seg>Para obter uma lista detalhada, consulte o aplicativo Ajuda e o Apêndice A (Atalhos de teclado) deste guia.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183325Z" creationid="firelinux" creationdate="20250728T134520Z">
+        <seg>Para uma lista detalhada, consulte o aplicativo Ajuda e o Apêndice A (Atalhos de teclado) deste guia.</seg>
       </tuv>
     </tu>
     <tu>
@@ -64404,6 +64444,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>For example, you could use it to consolidate multiple department budgets from different sheets into a single company-wide budget contained in a master sheet.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184522Z" creationid="timotheonb" creationdate="20261231T184522Z">
+        <seg>Por exemplo, é possível usá-lo para consolidar vários orçamentos de departamentos de planilhas diferentes em um único orçamento de toda a empresa contido em uma planilha mestre.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>For example, you might be writing a set of instructions that include some common paragraphs.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250409T170521Z" creationid="timot" creationdate="20250409T170521Z">
@@ -64702,8 +64750,8 @@
       <tuv lang="en-US">
         <seg>For information on how to create and use templates, see &lt;f0&gt;Chapter 4, Using Styles and Templates&lt;/f0&gt;, in this guide.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T012021Z" creationid="firelinux" creationdate="20250907T012021Z">
-        <seg>Para obter informações sobre como criar e usar modelos, consulte o &lt;f0&gt;Capítulo 4, Usando Estilos e Modelos&lt;/f0&gt;, neste guia.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183202Z" creationid="firelinux" creationdate="20250907T012021Z">
+        <seg>Para informações sobre como criar e usar modelos, consulte o &lt;f0&gt;Capítulo 4, Usando Estilos e Modelos&lt;/f0&gt;, neste guia.</seg>
       </tuv>
     </tu>
     <tu>
@@ -64718,8 +64766,8 @@
       <tuv lang="en-US">
         <seg>For information on how to save files manually or automatically, see the &lt;f0&gt;Getting Started Guide&lt;/f0&gt;.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250909T012946Z" creationid="firelinux" creationdate="20250909T012946Z">
-        <seg>Para obter informações sobre como salvar arquivos manual ou automaticamente, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183206Z" creationid="firelinux" creationdate="20250909T012946Z">
+        <seg>Para informações sobre como salvar arquivos manual ou automaticamente, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65022,8 +65070,8 @@
       <tuv lang="en-US">
         <seg>For more changes to font characteristics, see “&lt;bf1&gt;Font effects&lt;/bf1&gt;” &lt;bf2&gt;below&lt;/bf2&gt;.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165831Z" creationid="firelinux" creationdate="20260403T165831Z">
-        <seg>Para obter mais informações sobre alterações nas características da fonte, consulte “&lt;bf1&gt;Efeitos de fonte&lt;/bf1&gt;”&lt;bf2&gt;abaixo&lt;/bf2&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183354Z" creationid="firelinux" creationdate="20260403T165831Z">
+        <seg>Para mais informações sobre alterações nas características da fonte, consulte “&lt;bf1&gt;Efeitos de fonte&lt;/bf1&gt;” &lt;bf2&gt;abaixo&lt;/bf2&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65198,8 +65246,8 @@
       <tuv lang="en-US">
         <seg>For more information about regular expressions, see the section entitled &lt;f1&gt;&lt;bf2&gt;Searching and filtering with regular expressions&lt;/bf2&gt;&lt;/f1&gt;&lt;s3/&gt;later in this chapter.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165215Z" creationid="firelinux" creationdate="20260403T165215Z">
-        <seg>Para obter mais informações sobre expressões regulares, consulte a seção intitulada&lt;f1&gt;&lt;bf2&gt;Pesquisa e filtragem com expressões regulares&lt;/bf2&gt;&lt;/f1&gt;&lt;s3/&gt;mais tarde neste capítulo.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183238Z" creationid="firelinux" creationdate="20260403T165215Z">
+        <seg>Para mais informações sobre expressões regulares, consulte a seção intitulada&lt;f1&gt;&lt;bf2&gt;Pesquisa e filtragem com expressões regulares&lt;/bf2&gt;&lt;/f1&gt;&lt;s3/&gt;mais tarde neste capítulo.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65342,8 +65390,8 @@
       <tuv lang="en-US">
         <seg>For more information on creating and opening spreadsheets, see the &lt;f0&gt;Getting Started Guide&lt;/f0&gt;.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T011824Z" creationid="firelinux" creationdate="20250907T011824Z">
-        <seg>Para obter mais informações sobre como criar e abrir planilhas, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183154Z" creationid="firelinux" creationdate="20250907T011824Z">
+        <seg>Para mais informações sobre como criar e abrir planilhas, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65756,6 +65804,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>For more information, refer to Chapter 10, Using Pivot Tables.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184314Z" creationid="timotheonb" creationdate="20261231T182758Z">
+        <seg>Para mais informações, consulte o Capítulo 10, "Tabelas dinâmicas".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>For more information, refer to Chapter 13, Macros, in the &lt;f0&gt;Calc Guide&lt;/f0&gt;.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250122T175721Z" creationid="olivier-tdf" creationdate="20250114T124942Z">
@@ -65926,8 +65982,8 @@
       <tuv lang="en-US">
         <seg>For more information, see Chapter 16 Setting up and Customizing.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165834Z" creationid="firelinux" creationdate="20260403T165834Z">
-        <seg>Para obter mais informações, consulte o Capítulo 16: Configuração e Personalização.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183449Z" creationid="firelinux" creationdate="20260403T165834Z">
+        <seg>Para mais informações, consulte o Capítulo 16: Configurar e personalizar.</seg>
       </tuv>
     </tu>
     <tu>
@@ -97484,6 +97540,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Open the document containing the cell ranges to be consolidated.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184534Z" creationid="timotheonb" creationdate="20261231T184534Z">
+        <seg>Abra o documento que contém os intervalos de células a serem consolidados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Open the document to be redacted in LibreOffice Writer, Calc or Impress, then go to &lt;f0&gt;Tools &gt; Redact&lt;/f0&gt; on the Menu bar and the following happens:</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250328T205632Z" creationid="olivier-tdf" creationdate="20250328T205632Z">
@@ -100078,8 +100142,8 @@
       <tuv lang="en-US">
         <seg>Password protection is common to all LibreOffice modules; for more information, see the &lt;f0&gt;Getting Started Guide&lt;/f0&gt;.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250918T001409Z" creationid="firelinux" creationdate="20250918T001409Z">
-        <seg>A proteção por senha é comum a todos os módulos do LibreOffice; para obter mais informações, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183218Z" creationid="firelinux" creationdate="20250918T001409Z">
+        <seg>A proteção por senha é comum a todos os módulos do LibreOffice; para mais informações, consulte o &lt;f0&gt;Guia de Introdução&lt;/f0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107759,8 +107823,8 @@
       <tuv lang="en-US">
         <seg>See &lt;a0&gt;&lt;f1&gt;https://unicode-org.github.io/icu/userguide/strings/regexp.html&lt;/f1&gt;&lt;/a0&gt; for further details, including a full definition of the syntax for ICU Regular Expressions.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165329Z" creationid="firelinux" creationdate="20260403T165329Z">
-        <seg>Ver&lt;a0&gt;&lt;f1&gt;https://unicode-org.github.io/icu/userguide/strings/regexp.html&lt;/f1&gt;&lt;/a0&gt; Para obter mais detalhes, incluindo uma definição completa da sintaxe das Expressões Regulares ICU.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183258Z" creationid="firelinux" creationdate="20260403T165329Z">
+        <seg>Ver&lt;a0&gt;&lt;f1&gt;https://unicode-org.github.io/icu/userguide/strings/regexp.html&lt;/f1&gt;&lt;/a0&gt; para mais detalhes, incluindo uma definição completa da sintaxe das Expressões Regulares ICU.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107799,8 +107863,8 @@
       <tuv lang="en-US">
         <seg>See &lt;f0&gt;Chapter 16, Installing an extension&lt;/f0&gt; for instructions on how to install an extension.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20251104T152934Z" creationid="timotheonb" creationdate="20251104T152934Z">
-        <seg>Consulte o &lt;f0&gt;Capítulo 16, Instalar uma extensão&lt;/f0&gt; para obter instruções sobre como instalar uma extensão.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183232Z" creationid="timotheonb" creationdate="20251104T152934Z">
+        <seg>Consulte o &lt;f0&gt;Capítulo 16, Instalar uma extensão&lt;/f0&gt; para instruções sobre como instalar uma extensão.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107815,24 +107879,24 @@
       <tuv lang="en-US">
         <seg>See &lt;f0&gt;Chapter 8, Printing, Exporting, E-mailing, and Signing&lt;/f0&gt; for more information about digital signatures.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250906T234713Z" creationid="firelinux" creationdate="20250906T234713Z">
-        <seg>Consulte o &lt;f0&gt;Capítulo 8, Impressão, Exportação, E-mail e Assinatura&lt;/f0&gt; para obter mais informações sobre assinaturas digitais.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183102Z" creationid="firelinux" creationdate="20250906T234713Z">
+        <seg>Consulte o &lt;f0&gt;Capítulo 8, Impressão, Exportação, E-mail e Assinatura&lt;/f0&gt; para mais informações sobre assinaturas digitais.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
         <seg>See &lt;f0&gt;Chapter 9, Using Formulas and Functions&lt;/f0&gt;, for more information about wildcards.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165518Z" creationid="firelinux" creationdate="20260403T165518Z">
-        <seg>Ver&lt;f0&gt;Capítulo 9, Usando Fórmulas e Funções&lt;/f0&gt;Para obter mais informações sobre curingas.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183319Z" creationid="firelinux" creationdate="20260403T165518Z">
+        <seg>Ver&lt;f0&gt;Capítulo 9, Usando Fórmulas e Funções&lt;/f0&gt; para mais informações sobre curingas.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
         <seg>See &lt;f0&gt;Chapter 9, Using Formulas and Functions&lt;/f0&gt;, for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250906T213725Z" creationid="firelinux" creationdate="20250906T213725Z">
-        <seg>Consulte o &lt;f0&gt;Capítulo 9, Usando Fórmulas e Funções&lt;/f0&gt;, para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183045Z" creationid="firelinux" creationdate="20250906T213725Z">
+        <seg>Consulte o &lt;f0&gt;Capítulo 9, Usando Fórmulas e Funções&lt;/f0&gt;, para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107943,8 +108007,8 @@
       <tuv lang="en-US">
         <seg>See Chapter 1, &lt;f0&gt;Introduction, Opening a CSV File&lt;/f0&gt; for instructions on how to import a CSV file.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20251103T115256Z" creationid="timotheonb" creationdate="20251103T115256Z">
-        <seg>Consulte o Capítulo 1, &lt;f0&gt;Introdução, Abrir um arquivo CSV&lt;/f0&gt; para obter instruções sobre como importar um arquivo CSV.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183228Z" creationid="timotheonb" creationdate="20251103T115256Z">
+        <seg>Consulte o Capítulo 1, &lt;f0&gt;Introdução, Abrir um arquivo CSV&lt;/f0&gt; para instruções sobre como importar um arquivo CSV.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108255,8 +108319,8 @@
       <tuv lang="en-US">
         <seg>See Chapter4, Using Styles and Templates, for more information on the options.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T184350Z" creationid="firelinux" creationdate="20260403T184350Z">
-        <seg>Consulte o Capítulo 4, "Usando Estilos e Modelos", para obter mais informações sobre as opções.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184220Z" creationid="firelinux" creationdate="20260403T184350Z">
+        <seg>Consulte o Capítulo 4, "Estilos e modelos", para mais informações sobre as opções.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108271,24 +108335,24 @@
       <tuv lang="en-US">
         <seg>See Chapter 16, Setting up and Customizing for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T003054Z" creationid="firelinux" creationdate="20250907T003054Z">
-        <seg>Consulte o Capítulo 16, Configuração e Personalização para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183116Z" creationid="firelinux" creationdate="20250907T003054Z">
+        <seg>Consulte o Capítulo 16, Configuração e Personalização para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
         <seg>See Chapter 4, Using Styles and Templates, for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165604Z" creationid="firelinux" creationdate="20260403T165604Z">
-        <seg>Consulte o Capítulo 4, "Usando Estilos e Modelos", para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184220Z" creationid="firelinux" creationdate="20260403T165604Z">
+        <seg>Consulte o Capítulo 4, "Estilos e modelos", para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
       <tuv lang="en-US">
         <seg>See Chapter 4, Using Styles and Templates.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T184726Z" creationid="firelinux" creationdate="20260403T184726Z">
-        <seg>Consulte o Capítulo 4, "Usando Estilos e Modelos".</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184220Z" creationid="firelinux" creationdate="20260403T184726Z">
+        <seg>Consulte o Capítulo 4, "Estilos e modelos".</seg>
       </tuv>
     </tu>
     <tu>
@@ -108303,8 +108367,8 @@
       <tuv lang="en-US">
         <seg>See Chapter 9, Using Formulas and Functions, for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165348Z" creationid="firelinux" creationdate="20260403T165348Z">
-        <seg>Consulte o Capítulo 9, "Usando Fórmulas e Funções", para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183303Z" creationid="firelinux" creationdate="20260403T165348Z">
+        <seg>Consulte o Capítulo 9, "Usando Fórmulas e Funções", para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108647,8 +108711,8 @@
       <tuv lang="en-US">
         <seg>See the Help system for more information about these options.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T165252Z" creationid="firelinux" creationdate="20260403T165252Z">
-        <seg>Consulte o sistema de Ajuda para obter mais informações sobre essas opções.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183243Z" creationid="firelinux" creationdate="20260403T165252Z">
+        <seg>Consulte o sistema de Ajuda para mais informações sobre essas opções.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109055,8 +109119,8 @@
       <tuv lang="en-US">
         <seg>See &lt;f0&gt;Chapter 16, Setting up and Customizing&lt;/f0&gt;, for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="timotheonb" changedate="20250904T004036Z" creationid="timotheonb" creationdate="20250904T004036Z">
-        <seg>Consulte &lt;f0&gt;o Capítulo 16, Configurar e personalizar&lt;/f0&gt;, para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183040Z" creationid="timotheonb" creationdate="20250904T004036Z">
+        <seg>Consulte &lt;f0&gt;o Capítulo 16, Configurar e personalizar&lt;/f0&gt;, para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109071,8 +109135,8 @@
       <tuv lang="en-US">
         <seg>See the &lt;f3&gt;Getting Started Guide&lt;/f3&gt; for more information.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20251120T194708Z" creationid="firelinux" creationdate="20250906T234628Z">
-        <seg>Consulte o &lt;f3&gt;Guia de Introdução&lt;/f3&gt; para obter mais informações.</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T183053Z" creationid="firelinux" creationdate="20250906T234628Z">
+        <seg>Consulte o &lt;f3&gt;Guia de Introdução&lt;/f3&gt; para mais informações.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109193,6 +109257,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260914T124541Z" creationid="timotheonb" creationdate="20260914T124541Z">
         <seg>Selecione &lt;f0&gt;Comprimir&lt;/f0&gt; no menu de contexto para abrir uma caixa de diálogo Comprimir figura, onde é definido as opções de compactação.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select &lt;f0&gt;Data &gt; Consolidate&lt;/f0&gt; on the Menu bar to open the Consolidate dialog (Figure &lt;t1&gt;1&lt;/t1&gt;).</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T185907Z" creationid="timotheonb" creationdate="20261231T185837Z">
+        <seg>Selecione &lt;f0&gt;Dados &gt; Consolidar&lt;/f0&gt; na Barra de menus para abrir a caixa de diálogo Consolidar (Figura &lt;t1&gt;1&lt;/t1&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -123630,6 +123702,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The Consolidate tool allows you to combine and aggregate data spread across one or more sheets.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184434Z" creationid="timotheonb" creationdate="20261231T184434Z">
+        <seg>A ferramenta Consolidar permite combinar e agregar dados espalhados por uma ou mais planilhas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The Contextual Single interface shows functions in a single-line toolbar with context-dependent content.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20260503T173927Z" creationid="olivier" creationdate="20260503T173927Z">
@@ -130976,8 +131056,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>The options available are described in Chapter 4, Using Styles and Templates.</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T184028Z" creationid="firelinux" creationdate="20260403T184028Z">
-        <seg>As opções disponíveis são descritas no Capítulo 4, "Usando Estilos e Modelos".</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184220Z" creationid="firelinux" creationdate="20260403T184028Z">
+        <seg>As opções disponíveis são descritas no Capítulo 4, "Estilos e modelos".</seg>
       </tuv>
     </tu>
     <tu>
@@ -138718,6 +138798,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>This tool is useful if you need to quickly summarize a large, scattered set of data for review.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184444Z" creationid="timotheonb" creationdate="20261231T184444Z">
+        <seg>Essa ferramenta é útil se precisar resumir rapidamente um grande conjunto de dados dispersos para revisão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>This tool makes table data entry easier in spreadsheets, accelerating intensive manual input.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250123T221354Z" creationid="olivier" creationdate="20250123T221354Z">
@@ -140766,6 +140854,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To consolidate data:</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184527Z" creationid="timotheonb" creationdate="20261231T184527Z">
+        <seg>Para consolidar dados:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To control the content and quality of the resulting EPUB file in Writer, do the following:</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250327T194943Z" creationid="olivier" creationdate="20250327T194943Z">
@@ -142168,8 +142264,8 @@ Tab / ⇥</seg>
       <tuv lang="en-US">
         <seg>To format the background color for a cell or a group of cells (see Chapter 4, Using Styles and Templates, for more information):</seg>
       </tuv>
-      <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T184647Z" creationid="firelinux" creationdate="20260403T184647Z">
-        <seg>Para formatar a cor de fundo de uma célula ou de um grupo de células (consulte o Capítulo 4, Usando Estilos e Modelos, para obter mais informações):</seg>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184045Z" creationid="firelinux" creationdate="20260403T184647Z">
+        <seg>Para formatar a cor de fundo de uma célula ou de um grupo de células (veja Capítulo 4, Estilos e modelos, para mais informações):</seg>
       </tuv>
     </tu>
     <tu>
@@ -148610,6 +148706,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250126T183835Z" creationid="timot" creationdate="20250126T183835Z">
         <seg>Use as teclas de seta para se mover para o início do próximo trecho de texto a ser selecionado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Use the associated &lt;f1&gt;Shrink / Expand&lt;/f1&gt; button if you need to minimize the dialog while you select the range.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T190308Z" creationid="timotheonb" creationdate="20261231T185938Z">
+        <seg>Use o botão associado &lt;f1&gt;Encolher / Expandir&lt;/f1&gt; se precisar minimizar a caixa de diálogo enquanto seleciona o intervalo.</seg>
       </tuv>
     </tu>
     <tu>
