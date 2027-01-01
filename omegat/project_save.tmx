@@ -5112,6 +5112,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;f0&gt;Column labels&lt;/f0&gt; – Works the same as &lt;f1&gt;Row labels&lt;/f1&gt;, but with columns instead.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181520Z" creationid="timotheonb" creationdate="20270101T181520Z">
+        <seg>&lt;f0&gt;Rótulos das colunas&lt;/f0&gt;  – funciona da mesma forma que &lt;f1&gt;Rótulos das linhas&lt;/f1&gt;, mas com colunas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;f0&gt;Column type&lt;/f0&gt; – select a column in the preview window and select the data type to be applied to the imported data.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20250909T012808Z" creationid="firelinux" creationdate="20250909T012808Z">
@@ -9096,6 +9104,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;f0&gt;Row labels&lt;/f0&gt; – Consolidates rows by matching label.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181226Z" creationid="timotheonb" creationdate="20270101T181226Z">
+        <seg>&lt;f0&gt;Rótulos das linhas&lt;/f0&gt; – consolida linhas combinando rótulo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;f0&gt;Row&lt;/f0&gt; – type a row number and press the &lt;f1&gt;Enter&lt;/f1&gt; key to reposition the cell cursor to the specified row in the same column.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20251022T190029Z" creationid="timotheonb" creationdate="20251022T190029Z">
@@ -12736,6 +12752,30 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;s0&gt;Consolidate dialog – Options section&lt;/s0&gt;&lt;s1&gt;Consolidate dialog – Options section&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181021Z" creationid="timotheonb" creationdate="20270101T181021Z">
+        <seg>&lt;s0&gt;Caixa de diálogo Consolidar – seção Opções&lt;/s0&gt;&lt;s1&gt;Caixa de diálogo Consolidar – seção Opções&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Consolidate dialog&lt;/s0&gt;&lt;s1&gt;Consolidate dialog&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180807Z" creationid="timotheonb" creationdate="20270101T180807Z">
+        <seg>&lt;s0&gt;Caixa de diálogo Consolidar&lt;/s0&gt;&lt;s1&gt;Caixa de diálogo Consolidar&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Consolidated sales by region&lt;/s0&gt;&lt;s1&gt;Consolidated sales by region&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182414Z" creationid="timotheonb" creationdate="20270101T182414Z">
+        <seg>&lt;s0&gt;Vendas consolidadas por região&lt;/s0&gt;&lt;s1&gt;Vendas consolidadas por região&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;s0&gt;Context menu for grammar errors&lt;/s0&gt;&lt;s1&gt;Context menu for grammar errors&lt;/s1&gt;</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250207T104802Z" creationid="timot" creationdate="20250207T104802Z">
@@ -16216,6 +16256,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>&lt;s0&gt;Sales data with AutoFilter applied (only the first few rows are shown)&lt;/s0&gt;&lt;s1&gt;Sales data with AutoFilter applied (only the first few rows are shown)&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183017Z" creationid="timotheonb" creationdate="20270101T183017Z">
+        <seg>&lt;s0&gt;Dados de vendas com filtro automático aplicado (apenas as primeiras linhas são exibidas)&lt;/s0&gt;&lt;s1&gt;Dados de vendas com filtro automático aplicado (apenas as primeiras linhas são exibidas)&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>&lt;s0&gt;Sample currency data&lt;/s0&gt;&lt;s1&gt;Sample currency data&lt;/s1&gt;</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20261110T115542Z" creationid="timotheonb" creationdate="20261110T115542Z">
@@ -17612,6 +17660,22 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260405T115818Z" creationid="vitor" creationdate="20260405T115738Z">
         <seg>&lt;s0&gt;Eixo Y ajustado para cruzar o eixo X num valor especificado&lt;/s0&gt;&lt;s1&gt;Eixo Y ajustado para cruzar o eixo X num valor especificado&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Year 1 sales by region&lt;/s0&gt;&lt;s1&gt;Year 1 sales by region&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182043Z" creationid="timotheonb" creationdate="20270101T181818Z">
+        <seg>&lt;s0&gt;Vendas do 1º ano por região&lt;/s0&gt;&lt;s1&gt;Vendas do 1º ano por região&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>&lt;s0&gt;Year 2 sales by region&lt;/s0&gt;&lt;s1&gt;Year 2 sales by region&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182219Z" creationid="timotheonb" creationdate="20270101T182219Z">
+        <seg>&lt;s0&gt;Vendas do 2º ano por região&lt;/s0&gt;&lt;s1&gt;Vendas do 2º ano por região&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -19380,6 +19444,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20251019T150029Z" creationid="olivier" creationdate="20251019T150029Z">
         <seg>Uma caixa de diálogo Gerenciar alterações aparece, mostrando todas as alterações através das diferentes versões.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>A SUBTOTAL example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182743Z" creationid="timotheonb" creationdate="20270101T182743Z">
+        <seg>Um exemplo de SUBTOTAL</seg>
       </tuv>
     </tu>
     <tu>
@@ -27737,6 +27809,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>AutoFilters are described in Chapter 2, Entering, Editing and Formatting Data.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182943Z" creationid="timotheonb" creationdate="20270101T182943Z">
+        <seg>Os filtros automáticos são descritos no Capítulo 2, Inserir, editar e formatar dados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>AutoFormat</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20260403T184653Z" creationid="firelinux" creationdate="20260403T184653Z">
@@ -31145,6 +31225,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Calc offers two methods of creating subtotals: the SUBTOTAL function and the Subtotals tool.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182531Z" creationid="timotheonb" creationdate="20270101T182531Z">
+        <seg>O Calc oferece dois métodos de criação de subtotais: a função SUBTOTAL e a ferramenta Subtotais.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Calc opens a dialog box to confirm the pivot chart deletion.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261013T094433Z" creationid="olivier" creationdate="20261013T094433Z">
@@ -31309,6 +31397,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T183355Z" creationid="olivier" creationdate="20261025T183355Z">
         <seg>O Calc recalcula o número aleatório em A1, apesar de o usuário não alterar a fórmula em A1 e apesar de B2 ser atualizada e não ter relação com A1.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Calc runs the function from step &lt;bf1&gt;8)&lt;/bf1&gt;&lt;s2/&gt;on your source data ranges and populates the target range with the results.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180648Z" creationid="timotheonb" creationdate="20270101T180648Z">
+        <seg>O Calc executa a função da etapa &lt;bf1&gt;8)&lt;/bf1&gt;&lt;s2/&gt;em seus intervalos de dados de origem e preenche o intervalo de destino com os resultados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -35009,6 +35105,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Click &lt;f0&gt;OK &lt;/f0&gt;to consolidate the ranges.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180628Z" creationid="timotheonb" creationdate="20270101T180628Z">
+        <seg>Clique em &lt;f0&gt;OK&lt;/f0&gt; para consolidar os intervalos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Click &lt;f0&gt;OK&lt;/f0&gt; again to close the Properties dialog.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250328T230828Z" creationid="olivier-tdf" creationdate="20250328T230828Z">
@@ -38041,6 +38145,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Click on the &lt;f0&gt;&lt;f1&gt;Copy &lt;/f1&gt;&lt;/f0&gt;&lt;f2&gt;results to &lt;/f2&gt;field, then type a reference to the first cell of the target range or select it with your mouse.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180354Z" creationid="timotheonb" creationdate="20270101T180354Z">
+        <seg>Clique no campo &lt;f0&gt;&lt;f1&gt;Copiar &lt;/f1&gt;&lt;/f0&gt;&lt;f2&gt;resultados ao &lt;/f2&gt;campo, e digite uma referência à primeira célula do intervalo de destino ou selecione-a com o mouse.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Click on the &lt;f0&gt;Align Left&lt;/f0&gt;, &lt;f1&gt;Align Center&lt;/f1&gt;, &lt;f2&gt;Align Right&lt;/f2&gt;, or &lt;f3&gt;Justified&lt;/f3&gt; icons on the Alignment panel of the Properties deck on the Sidebar.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250204T160437Z" creationid="olivier" creationdate="20250204T160437Z">
@@ -39213,6 +39325,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250122T223053Z" creationid="olivier-tdf" creationdate="20250122T223053Z">
         <seg>Clique no ícone &lt;f0&gt;Fixar linhas e colunas&lt;/f0&gt; na barra de ferramentas padrão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Click the &lt;f0&gt;Function Wizard&lt;/f0&gt; icon on the Formula bar</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T184102Z" creationid="timotheonb" creationdate="20270101T184102Z">
+        <seg>Clique no ícone &lt;f0&gt;Assistente de funções&lt;/f0&gt; na Barra de fórmulas.</seg>
       </tuv>
     </tu>
     <tu>
@@ -41681,10 +41801,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Consolidate by</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181128Z" creationid="timotheonb" creationdate="20270101T181128Z">
+        <seg>Consolidar por</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Consolidate dialog</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T184420Z" creationid="timotheonb" creationdate="20261231T184420Z">
         <seg>Caixa de diálogo Consolidar</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidate dialog – Options section</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181124Z" creationid="timotheonb" creationdate="20270101T181124Z">
+        <seg>Caixa de diálogo Consolidar – seção Opções</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidated sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182432Z" creationid="timotheonb" creationdate="20270101T182432Z">
+        <seg>Vendas consolidadas por região</seg>
       </tuv>
     </tu>
     <tu>
@@ -41697,10 +41841,34 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Consolidation example</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181650Z" creationid="timotheonb" creationdate="20270101T181650Z">
+        <seg>Exemplo de consolidação</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Consolidation functions perform calculations on data sets.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T114334Z" creationid="olivier" creationdate="20261025T114334Z">
         <seg>As funções de consolidação executam cálculos em conjuntos de dados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidation labels must be contained within each range, and the text of corresponding row or column labels must match for the rows or columns &lt;s0/&gt;to be combined.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181209Z" creationid="timotheonb" creationdate="20270101T181209Z">
+        <seg>Os rótulos de consolidação devem estar contidos em cada intervalo, e o texto dos rótulos de linha ou coluna correspondentes devem ser o mesmo para as linhas ou colunas &lt;s0/&gt;para serem combinados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Consolidation settings</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180855Z" creationid="timotheonb" creationdate="20270101T180855Z">
+        <seg>Configurações de consolidação</seg>
       </tuv>
     </tu>
     <tu>
@@ -43157,6 +43325,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260226T112342Z" creationid="timotheonb" creationdate="20260226T112342Z">
         <seg>Criar estilos</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Creating subtotals</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182520Z" creationid="timotheonb" creationdate="20270101T182520Z">
+        <seg>Criar subtotais</seg>
       </tuv>
     </tu>
     <tu>
@@ -56075,6 +56251,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;1&lt;/seq0&gt;: Consolidate dialog</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180833Z" creationid="timotheonb" creationdate="20270101T180833Z">
+        <seg>Figura &lt;seq0&gt;1&lt;/seq0&gt;: caixa de diálogo Consolidar</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;1&lt;/seq0&gt;: Customize dialog — Keyboard &lt;f1&gt;tab&lt;/f1&gt; for Linux/Windows</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250302T234108Z" creationid="olivier" creationdate="20250302T234044Z">
@@ -57563,6 +57747,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;2&lt;/seq0&gt;: Consolidate dialog – Options section</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181056Z" creationid="timotheonb" creationdate="20270101T181056Z">
+        <seg>Figura &lt;seq0&gt;2&lt;/seq0&gt;: Caixa de diálogo Consolidar – seção Opções</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;2&lt;/seq0&gt;: Contextual Single interface</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20260819T175057Z" creationid="olivier" creationdate="20260819T175057Z">
@@ -58587,6 +58779,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;3&lt;/seq0&gt;: Year 1 sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182112Z" creationid="timotheonb" creationdate="20270101T181821Z">
+        <seg>Figura &lt;seq0&gt;3&lt;/seq0&gt;: vendas do 1º ano por região</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;40&lt;/seq0&gt;: Cell Protection tab in Format Cells dialog</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250209T183341Z" creationid="olivier-tdf" creationdate="20250209T183341Z">
@@ -59163,6 +59363,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;4&lt;/seq0&gt;: Year 2 sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182231Z" creationid="timotheonb" creationdate="20270101T182231Z">
+        <seg>Figura &lt;seq0&gt;4&lt;/seq0&gt;: vendas do 2º ano por região</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;seq0&gt;50&lt;/seq0&gt;: Equation information displayed in the Status bar</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260408T004504Z" creationid="vitor" creationdate="20260408T004504Z">
@@ -59351,6 +59559,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260821T180651Z" creationid="timotheonb" creationdate="20260821T180651Z">
         <seg>Figura &lt;seq0&gt;5&lt;/seq0&gt;: barra de ferramentas Cor</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;5&lt;/seq0&gt;: Consolidated sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182428Z" creationid="timotheonb" creationdate="20270101T182428Z">
+        <seg>Figura &lt;seq0&gt;5&lt;/seq0&gt;: vendas consolidadas por região</seg>
       </tuv>
     </tu>
     <tu>
@@ -59743,6 +59959,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261020T221506Z" creationid="olivier" creationdate="20261020T221506Z">
         <seg>Figura &lt;seq0&gt;6&lt;/seq0&gt;: Operador de referência para um intervalo</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;seq0&gt;6&lt;/seq0&gt;: Sales data with AutoFilter applied (only the first few rows are shown)</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183030Z" creationid="timotheonb" creationdate="20270101T183030Z">
+        <seg>Figura &lt;seq0&gt;6&lt;/seq0&gt;: Dados de vendas com filtro automático aplicado (apenas as primeiras linhas são exibidas)</seg>
       </tuv>
     </tu>
     <tu>
@@ -60667,10 +60891,26 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;t0&gt;4&lt;/t0&gt;&lt;s1/&gt;shows the &lt;f2&gt;Year 2&lt;/f2&gt; sheet, sales figures by region for each of four product colors.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182156Z" creationid="timotheonb" creationdate="20270101T182156Z">
+        <seg>Figura &lt;t0&gt;4&lt;/t0&gt;&lt;s1/&gt; mostra a planilha &lt;f2&gt;2º ano&lt;/f2&gt; com os números de vendas por região para cada uma das quatro cores do produto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;t0&gt;5&lt;/t0&gt;&lt;s1/&gt;illustrates this concept.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261020T220732Z" creationid="olivier" creationdate="20261020T220732Z">
         <seg>A Figura &lt;t0&gt;5&lt;/t0&gt;&lt;s1/&gt;ilustra esse conceito.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figure &lt;t0&gt;5&lt;/t0&gt;&lt;s1/&gt;shows the consolidated sales data, created by using the Consolidate dialog settings shown in Figure &lt;t2&gt;2&lt;/t2&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182311Z" creationid="timotheonb" creationdate="20270101T182311Z">
+        <seg>Figura &lt;t0&gt;5&lt;/t0&gt;&lt;s1/&gt; mostra os dados consolidados de vendas, criados usando as configurações da caixa de diálogo Consolidar, conforme mostrado na Figura &lt;t2&gt;2&lt;/t2&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -60763,6 +61003,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Figure &lt;t7&gt;3&lt;/t7&gt;&lt;s8/&gt;shows the contents of the &lt;f9&gt;Year 1&lt;/f9&gt; sheet, with sales figures by region for each of the four product colors.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181806Z" creationid="timotheonb" creationdate="20270101T181806Z">
+        <seg>Figura &lt;t7&gt;3&lt;/t7&gt;&lt;s8/&gt; mostra o conteúdo da planilha &lt;f9&gt;1º ano&lt;/f9&gt; com os números de vendas por região para cada uma das quatro cores do produto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Figure &lt;t8&gt;12&lt;/t8&gt;&lt;s9/&gt;shows an example of the hierarchical structure of macro libraries in LibreOffice.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250704T142801Z" creationid="olivier-tdf" creationdate="20250704T142801Z">
@@ -60775,6 +61023,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20251114T114548Z" creationid="timotheonb" creationdate="20251114T114548Z">
         <seg>Figura &lt;seq0&gt;9&lt;/seq0&gt;: caixa de diálogo Listas ordenadas</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Figures &lt;t0&gt;3&lt;/t0&gt;, &lt;t1&gt;4&lt;/t1&gt;, and &lt;t2&gt;5&lt;/t2&gt;&lt;s3/&gt;show a simple example of consolidation using a spreadsheet with the sheets &lt;f4&gt;Year 1&lt;/f4&gt;, &lt;f5&gt;Year 2&lt;/f5&gt;, and &lt;f6&gt;Consolidated Sales&lt;/f6&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181732Z" creationid="timotheonb" creationdate="20270101T181732Z">
+        <seg>Figuras &lt;t0&gt;3&lt;/t0&gt;, &lt;t1&gt;4&lt;/t1&gt;, e &lt;t2&gt;5&lt;/t2&gt;&lt;s3/&gt; mostram um exemplo simples de consolidação usando uma planilha com as abas.&lt;f4&gt;1º ano&lt;/f4&gt;, &lt;f5&gt;2º ano&lt;/f5&gt;, e &lt;f6&gt;Vendas consolidadas&lt;/f6&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -65224,6 +65480,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250126T184132Z" creationid="timot" creationdate="20250126T184132Z">
         <seg>Para mais informações sobre a seleção de texto do teclado, consulte o tópico "Navegar e selecionar com o teclado" na Ajuda do LibreOffice (&lt;f0&gt;F1&lt;/f0&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>For more information about named ranges, see Chapter 15, Calc as a Database.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180741Z" creationid="timotheonb" creationdate="20270101T180741Z">
+        <seg>Para informações sobre intervalos nomeados, consulte o Capítulo 15, Calc como banco de dados.</seg>
       </tuv>
     </tu>
     <tu>
@@ -77436,6 +77700,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If this option is unchecked, the tool will consolidate rows by position instead.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181454Z" creationid="timotheonb" creationdate="20270101T181454Z">
+        <seg>Se esta opção estiver desmarcada, a ferramenta consolidará as linhas por posição.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If this setting is later deactivated, the backslashes will need to be removed to avoid errors.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T185558Z" creationid="olivier" creationdate="20261025T185558Z">
@@ -77528,6 +77800,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260602T010832Z" creationid="vitor" creationdate="20260526T010914Z">
         <seg>Se já é familiarizado com a linguagem Basic (ou com uma linguagem de programação), o site de extensões Libreoffice (&lt;a0&gt;https://extensions.libreoffice.org&lt;/a0&gt;) tem um conjunto de cartões de referência rápida do LibreOffice Basic.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If you are consolidating the same cell ranges repeatedly, consider converting them into reusable named ranges to make the process easier.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180709Z" creationid="timotheonb" creationdate="20270101T180709Z">
+        <seg>Se estiver consolidando os mesmos intervalos de células repetidamente, considere convertê-los em intervalos nomeados reutilizáveis para tornar o processo mais fácil.</seg>
       </tuv>
     </tu>
     <tu>
@@ -78092,6 +78372,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>If you later open a document with consolidated ranges, they will still be available in the &lt;f0&gt;Consolidation ranges&lt;/f0&gt; list of the Consolidate dialog.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182510Z" creationid="timotheonb" creationdate="20270101T182510Z">
+        <seg>Se, posteriormente, você abrir um documento com intervalos consolidados, eles ainda estarão disponíveis na lista &lt;f0&gt;Intervalos de consolidação&lt;/f0&gt; da caixa de diálogo Consolidar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>If you make any changes to a template and its styles, the next time you open a spreadsheet that was created before you changed the template, a confirmation message is displayed.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260825T203852Z" creationid="timotheonb" creationdate="20260610T005137Z">
@@ -78520,6 +78808,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250701T085934Z" creationid="olivier-tdf" creationdate="20250701T085934Z">
         <seg>Se você usar constantes simbólicas definidas pela Interface de Programação de Aplicativos (API), é mais seguro assumir que os nomes diferenciam maiúsculas de minúsculas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>If you use the &lt;f0&gt;Link to source data&lt;/f0&gt; option, each source link is inserted into the target range, then ordered and hidden from view.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181639Z" creationid="timotheonb" creationdate="20270101T181639Z">
+        <seg>Se utilizar a opção &lt;f0&gt;Vincular aos dados da fonte&lt;/f0&gt;, cada vínculo de origem é inserido no intervalo de destino e, em seguida, ordenado e ocultado da visualização.</seg>
       </tuv>
     </tu>
     <tu>
@@ -81820,6 +82116,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>In the Consolidate dialog, expand the &lt;f0&gt;Options&lt;/f0&gt; section to access the settings shown in Figure &lt;t1&gt;2&lt;/t1&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180938Z" creationid="timotheonb" creationdate="20270101T180938Z">
+        <seg>Na caixa de diálogo Consolidar, expanda a seção &lt;f0&gt;Opções&lt;/f0&gt; para acessar as configurações mostradas na Figura&lt;t1&gt;2&lt;/t1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>In the Danish locale, however, the order is 'A', 'a', 'B', 'b'.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260401T110418Z" creationid="timotheonb" creationdate="20260401T110418Z">
@@ -82840,6 +83144,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261006T012336Z" creationid="olivier" creationdate="20261006T012336Z">
         <seg>Nesta seção, você pode escolher o número de etapas de aproximação realizadas durante os cálculos iterativos e o grau de precisão da resposta.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>In this section, choose whether to consolidate your source data ranges by their range position or by matching labels.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181142Z" creationid="timotheonb" creationdate="20270101T181142Z">
+        <seg>Nesta seção, escolha se deseja consolidar seus intervalos de dados de origem por sua posição de intervalo ou por rótulos correspondentes.</seg>
       </tuv>
     </tu>
     <tu>
@@ -94468,6 +94780,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Note that because the &lt;f3&gt;Link to source data&lt;/f3&gt; option was selected, clicking on the plus sign (+) indicators to the left of the data will reveal formula links back to the source ranges.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182405Z" creationid="timotheonb" creationdate="20270101T182405Z">
+        <seg>Observe que porque a opção &lt;f3&gt;Vincular aos dados da fonte&lt;/f3&gt; foi selecionada, clicar nos indicadores de sinal de mais (+) à esquerda dos dados revelará os links da fórmula de volta aos intervalos de origem.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Note that either the position or the size can be protected from unwanted changes by clicking the appropriate box in the &lt;f0&gt;Protect&lt;/f0&gt; section.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260412T104722Z" creationid="vitor" creationdate="20260412T104722Z">
@@ -94704,6 +95024,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="vitor" changedate="20260328T203604Z" creationid="vitor" creationdate="20260328T203604Z">
         <seg>Observe a diferença entre categorias e nomes de séries de dados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Note the different ordering of row and column labels between the two figures.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182204Z" creationid="timotheonb" creationdate="20270101T182204Z">
+        <seg>Observe a ordem diferente dos rótulos das linhas e colunas entre as duas figuras.</seg>
       </tuv>
     </tu>
     <tu>
@@ -96856,6 +97184,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250602T213705Z" creationid="olivier" creationdate="20250602T213705Z">
         <seg>Apenas as alças de seleção de canto estão ativas para rotação.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Only the final results of consolidation are displayed by default.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181646Z" creationid="timotheonb" creationdate="20270101T181646Z">
+        <seg>Apenas os resultados finais da consolidação são exibidos por padrão.</seg>
       </tuv>
     </tu>
     <tu>
@@ -99024,6 +99360,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261011T122137Z" creationid="olivier" creationdate="20261011T122137Z">
         <seg>Tabela dinâmica original (topo) e um exemplo Diferença de (embaixo)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Other available functions are Count, Average, Max, Min, Product, Count (numbers only), StdDev (sample), StDevP (population), Var (sample), and VarP (population).</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180617Z" creationid="timotheonb" creationdate="20270101T180617Z">
+        <seg>Outras funções disponíveis são: Contagem, Média, Máx., Mín., Produto, Contagem (somente números), DesvPad (amostra), DesvPadP (população), Var (amostra) e VarP (população).</seg>
       </tuv>
     </tu>
     <tu>
@@ -104829,6 +105173,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Repeat steps &lt;bf0&gt;3)&lt;/bf0&gt;&lt;s1/&gt;and &lt;bf2&gt;4)&lt;/bf2&gt;&lt;s3/&gt;to add additional source ranges.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180427Z" creationid="timotheonb" creationdate="20270101T174525Z">
+        <seg>Repita as etapas &lt;bf0&gt;3)&lt;/bf0&gt;&lt;s1/&gt;e &lt;bf2&gt;4)&lt;/bf2&gt;&lt;s3/&gt; para adicionar outros intervalos de origem.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Repeat this process as often as required.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T105033Z" creationid="olivier" creationdate="20261025T105033Z">
@@ -107069,6 +107421,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>SUBTOTAL is a relatively limited method for generating a subtotal, and works best if used with only a few categories.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182737Z" creationid="timotheonb" creationdate="20270101T182628Z">
+        <seg>SUBTOTAL é um método relativamente limitado para gerar um subtotal e funciona melhor se usado apenas com algumas categorias.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>SUM for addition</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261025T180324Z" creationid="olivier" creationdate="20261025T180324Z">
@@ -107137,6 +107497,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250224T232548Z" creationid="olivier-tdf" creationdate="20250224T232548Z">
         <seg>O Modo de segurança é usado para restaurar o LibreOffice depois que ele parou de funcionar, falha ao iniciar corretamente ou um arquivo foi corrompido.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Sales data with AutoFilter applied (only the first few rows are shown)</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183041Z" creationid="timotheonb" creationdate="20270101T183041Z">
+        <seg>Dados de vendas com filtro automático aplicado (apenas as primeiras linhas são exibidas)</seg>
       </tuv>
     </tu>
     <tu>
@@ -109533,6 +109901,14 @@
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Select &lt;f0&gt;Insert &gt; Function&lt;/f0&gt; on the Menu bar</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183930Z" creationid="timotheonb" creationdate="20270101T183930Z">
+        <seg>Selecione &lt;f0&gt;Inserir &gt; Função&lt;/f0&gt; na Barra de menus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Select &lt;f0&gt;Insert Columns Before / After&lt;/f0&gt; or &lt;f1&gt;Insert Rows Above / Below&lt;/f1&gt; in the context menu.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20251021T221637Z" creationid="timotheonb" creationdate="20251021T221637Z">
@@ -109569,6 +109945,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250204T160502Z" creationid="olivier" creationdate="20250204T160502Z">
         <seg>Selecione &lt;f0&gt;Esquerda&lt;/f0&gt;, &lt;f1&gt;Centro&lt;/f1&gt;, &lt;f2&gt;Direita&lt;/f2&gt;, &lt;f3&gt;Justificado&lt;/f3&gt;, &lt;f4&gt;Preenchido&lt;/f4&gt; ou &lt;f5&gt;Distribuído&lt;/f5&gt; no menu &lt;f6&gt;Horizontal&lt;/f6&gt; na guia &lt;f7&gt;Alinhamento&lt;/f7&gt; da caixa de diálogo Formatar células.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select &lt;f0&gt;Link to source data&lt;/f0&gt; to add formulas in the target range that link back to values in the source ranges.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181550Z" creationid="timotheonb" creationdate="20270101T181550Z">
+        <seg>Se escolher &lt;f0&gt;Vincular aos dados da fonte&lt;/f0&gt; para adicionar fórmulas no intervalo de destino que vinculam de volta aos valores nos intervalos de origem.</seg>
       </tuv>
     </tu>
     <tu>
@@ -110577,6 +110961,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250403T195724Z" creationid="olivier-tdf" creationdate="20250403T195540Z">
         <seg>Selecione um elemento formatado e edite seu estilo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select a function to aggregate your data in the &lt;f0&gt;Function &lt;/f0&gt;drop-down list.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180518Z" creationid="timotheonb" creationdate="20270101T180518Z">
+        <seg>Selecione uma função para agregar seus dados na lista suspensa &lt;f0&gt;Função&lt;/f0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -111905,6 +112297,14 @@
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250122T230326Z" creationid="olivier-tdf" creationdate="20250122T230326Z">
         <seg>Selecione a célula que manterá os zeros à esquerda e acesse a caixa de diálogo Formatar células (Figura &lt;t0&gt;24&lt;/t0&gt;) seguindo um destes procedimentos:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Select the cell to contain a subtotal.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183817Z" creationid="timotheonb" creationdate="20270101T183817Z">
+        <seg>Selecione a célula para conter um subtotal.</seg>
       </tuv>
     </tu>
     <tu>
@@ -123566,6 +123966,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The AutoFilter function is already applied to the sales data, as indicated by the down arrow buttons at the head of each column.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182817Z" creationid="timotheonb" creationdate="20270101T182817Z">
+        <seg>A função Autofiltro já está aplicada aos dados de vendas, conforme indicado pelos botões de seta para baixo no topo de cada coluna.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The AutoInput tool in Calc automatically completes entries, based on other entries in the same column.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250123T212333Z" creationid="olivier" creationdate="20250123T212333Z">
@@ -124938,6 +125346,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20261022T233828Z" creationid="olivier" creationdate="20261022T233828Z">
         <seg>A função PLANILHA() pode ser usada para retornar a posição da planilha na lista de planilhas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The SUBTOTAL function is listed under the Mathematical category of the Function Wizard, and the Functions deck of the Sidebar, which are described in Chapter 9, Using Formulas and Functions.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182722Z" creationid="timotheonb" creationdate="20270101T182623Z">
+        <seg>A função SUBTOTAL está listada na categoria Matemática do Assistente de função e no deque Funções da Barra lateral, que são descritos no Capítulo 9, Fórmulas e funções.</seg>
       </tuv>
     </tu>
     <tu>
@@ -127414,6 +127830,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The default is Sum.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180530Z" creationid="timotheonb" creationdate="20270101T180530Z">
+        <seg>O padrão é (Soma).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The default master slide is blank, but the remaining master slides have backgrounds and styled text.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250502T130656Z" creationid="timotheonb" creationdate="20250502T130656Z">
@@ -127514,6 +127938,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250615T130218Z" creationid="olivier-tdf" creationdate="20250615T130218Z">
         <seg>As ferramentas padrão disponíveis numa barra de ferramentas Desenho variam ligeiramente entre os módulos do LibreOffice.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The deletion is carried out without further confirmation.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T174630Z" creationid="timotheonb" creationdate="20270101T174544Z">
+        <seg>A exclusão é realizada sem confirmação adicional.</seg>
       </tuv>
     </tu>
     <tu>
@@ -132574,6 +133006,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>The selected range is added to the &lt;f1&gt;Consolidation ranges&lt;/f1&gt; list.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T174426Z" creationid="timotheonb" creationdate="20270101T174426Z">
+        <seg>O intervalo selecionado é adicionado à lista &lt;f1&gt;Intervalos de consolidação&lt;/f1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>The selected setting applies only to that ruler.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timot" changedate="20250224T110613Z" creationid="timot" creationdate="20250224T110613Z">
@@ -132890,6 +133330,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20250531T102231Z" creationid="timotheonb" creationdate="20250531T102231Z">
         <seg>O arquivo de som ou música é reiniciado assim que terminar até o próximo arquivo de som ou música inserido na apresentação de slides.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>The source ranges and target range are saved as part of the document.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182440Z" creationid="timotheonb" creationdate="20270101T182440Z">
+        <seg>Os intervalos de origem e de destino são salvos como parte do documento.</seg>
       </tuv>
     </tu>
     <tu>
@@ -141070,6 +141518,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>To create a summation subtotal for the &lt;f0&gt;Sales Value&lt;/f0&gt; field using the Function Wizard:</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183806Z" creationid="timotheonb" creationdate="20270101T183806Z">
+        <seg>Para criar um subtotal de soma para o campo &lt;f0&gt;Valor de venda&lt;/f0&gt; usando o Assistente de função:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>To create an HTML document, do the following:</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier" changedate="20250328T004829Z" creationid="olivier" creationdate="20250328T004829Z">
@@ -141346,6 +141802,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T174256Z" creationid="timotheonb" creationdate="20261231T143300Z">
         <seg>Para excluir todos os minigráficos de um grupo, execute um dos seguintes procedimentos:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To delete an entry in the &lt;f0&gt;Consolidation ranges&lt;/f0&gt; list, select it and click &lt;f1&gt;Delete&lt;/f1&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T174606Z" creationid="timotheonb" creationdate="20270101T174529Z">
+        <seg>Para excluir uma entrada da lista &lt;f0&gt;Intervalos de consolidação&lt;/f0&gt;, selecione-a e clique em &lt;f1&gt;Excluir&lt;/f1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -142602,6 +143066,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260825T203852Z" creationid="firelinux" creationdate="20260403T193338Z">
         <seg>Para destacar o conteúdo de texto num intervalo de dados, use o&lt;a0&gt;&lt;bf1&gt;Valorizando a valorização&lt;/bf1&gt;&lt;/a0&gt;&lt;s2/&gt;recurso&lt;bf3&gt;acima&lt;/bf3&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>To illustrate how to use the SUBTOTAL function, we use the sales data sheet shown in Figure &lt;t0&gt;6&lt;/t0&gt;.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182756Z" creationid="timotheonb" creationdate="20270101T182756Z">
+        <seg>Para ilustrar como usar a função SUBTOTAL, usamos a planilha de dados de vendas mostrada na &lt;t0&gt;6&lt;/t0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -146918,6 +147390,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Typically, this cell is at the bottom of the column being subtotaled, which, for our example, is the &lt;f0&gt;Sales Value&lt;/f0&gt; column.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183846Z" creationid="timotheonb" creationdate="20270101T183846Z">
+        <seg>Normalmente, essa célula está na parte inferior da coluna sendo subtotalizada, que, para nosso exemplo, é a coluna &lt;f0&gt;Valor de venda&lt;/f0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Typically, this will be 1,2,3; or a,b,c; or i,ii,iii.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260529T112309Z" creationid="timotheonb" creationdate="20260529T112309Z">
@@ -148178,6 +148658,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="lucianacmota0808" changedate="20250701T212830Z" creationid="lucianacmota0808" creationdate="20250701T212830Z">
         <seg>Use um dos seguintes métodos para desenhar uma linha ou seta:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Use one of the following methods to open the Function Wizard dialog (Figure &lt;t0&gt;7&lt;/t0&gt;):</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T183916Z" creationid="timotheonb" creationdate="20270101T183916Z">
+        <seg>Use um dos seguintes métodos para abrir a caixa de diálogo Assistente de funções (Figura &lt;t0&gt;7&lt;/t0&gt;):</seg>
       </tuv>
     </tu>
     <tu>
@@ -150450,6 +150938,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260821T180751Z" creationid="timotheonb" creationdate="20260821T180751Z">
         <seg>Deque Propriedades na Barra lateral</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Using the SUBTOTAL function</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182543Z" creationid="timotheonb" creationdate="20270101T182543Z">
+        <seg>Utilizar a função SUBTOTAL</seg>
       </tuv>
     </tu>
     <tu>
@@ -154454,6 +154950,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>When you select this option, any changes you make in the source ranges will automatically update values in the target range.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T181620Z" creationid="timotheonb" creationdate="20270101T181620Z">
+        <seg>Quando você seleciona esta opção, qualquer alteração feita nos intervalos de origem atualizará automaticamente os valores no intervalo de destino.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>When you select to edit a macro using &lt;f0&gt;Tools &gt; Macros &gt; Edit Macros&lt;/f0&gt; on the Menu bar, Calc displays the LibreOffice Basic IDE.</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20261231T141557Z" creationid="vitor" creationdate="20260525T233224Z">
@@ -156230,6 +156734,22 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>Year 1 sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182122Z" creationid="timotheonb" creationdate="20270101T182122Z">
+        <seg>Vendas do 1º ano por região</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>Year 2 sales by region</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182237Z" creationid="timotheonb" creationdate="20270101T182237Z">
+        <seg>Vendas do 2º ano por região</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>Yes</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="olivier-tdf" changedate="20250218T130854Z" creationid="olivier-tdf" creationdate="20250218T130854Z">
@@ -156802,6 +157322,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260327T194253Z" creationid="timotheonb" creationdate="20260327T194253Z">
         <seg>Você também pode selecionar um intervalo nomeado na lista.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>You can also select a named range in the drop-down list to the left of the field.</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T180442Z" creationid="timotheonb" creationdate="20270101T180442Z">
+        <seg>Você também pode selecionar um intervalo nomeado na lista suspensa à esquerda do campo.</seg>
       </tuv>
     </tu>
     <tu>
@@ -163222,6 +163750,14 @@ Tab / ⇥</seg>
     </tu>
     <tu>
       <tuv lang="en-US">
+        <seg>subtotals</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182539Z" creationid="timotheonb" creationdate="20270101T182539Z">
+        <seg>subtotais</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
         <seg>system cursor</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="firelinux" changedate="20250907T003039Z" creationid="firelinux" creationdate="20250907T003039Z">
@@ -163482,6 +164018,14 @@ Tab / ⇥</seg>
       </tuv>
       <tuv lang="pt-BR" changeid="timotheonb" changedate="20260616T133813Z" creationid="timotheonb" creationdate="20260616T133813Z">
         <seg>usar a caixa de diálogo Imprimir</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en-US">
+        <seg>using the SUBTOTAL function</seg>
+      </tuv>
+      <tuv lang="pt-BR" changeid="timotheonb" changedate="20270101T182535Z" creationid="timotheonb" creationdate="20270101T182535Z">
+        <seg>Utilizar a função SUBTOTAL</seg>
       </tuv>
     </tu>
     <tu>
